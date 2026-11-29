@@ -1,5 +1,6 @@
 import type { LegalDisclaimerVariant } from "@/components/legal-disclaimer";
 import type { ServiceDeepFaq } from "@/lib/service-deep-types";
+import { isPaintingFocusedPath } from "@/lib/painting-focus";
 
 export type LocationServiceMatrixEntry = {
   citySlug: string;
@@ -151,7 +152,7 @@ function entry(
       {
         question: "Can you combine this service with related scopes?",
         answer:
-          "Yes. Local programmes often bundle waterproofing, structural repair, access, and final coatings under one project manager with shared QA reporting.",
+          "Yes. Local programmes often bundle interior, exterior, roof, and access painting under one project manager with shared QA reporting.",
       },
       {
         question: "Do you coordinate with managing agents on sectional-title sites?",
@@ -168,7 +169,7 @@ function entry(
   };
 }
 
-export const locationServiceMatrix: LocationServiceMatrixEntry[] = [
+const ALL_LOCATION_SERVICE_MATRIX: LocationServiceMatrixEntry[] = [
   entry(
     "sandton",
     "Sandton",
@@ -490,10 +491,16 @@ export const locationServiceMatrix: LocationServiceMatrixEntry[] = [
     "body-corporate",
     "/painting/body-corporate",
     "Body corporate painting",
-    "Ebotse body corporates benefit from integrated waterproofing, painting, and QA documentation for MRRP updates.",
+    "Ebotse body corporates benefit from integrated painting programmes and QA documentation for MRRP updates.",
     "stsma",
   ),
 ];
+
+/** Public location×service pages kept after the painting-only reposition. */
+export const locationServiceMatrix: LocationServiceMatrixEntry[] =
+  ALL_LOCATION_SERVICE_MATRIX.filter((entry) =>
+    isPaintingFocusedPath(entry.spokePath),
+  );
 
 export function getLocationServiceEntry(citySlug: string, serviceSlug: string) {
   return locationServiceMatrix.find(

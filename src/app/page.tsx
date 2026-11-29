@@ -15,9 +15,9 @@ import { homeFaqs } from "@/data/home-faqs";
 import { withOgImage } from "@/lib/page-metadata";
 
 export const metadata = withOgImage({
-  title: "Gauteng Painting, Waterproofing & Structural Repairs",
+  title: "Gauteng Painting Contractors | Interior, Exterior & Industrial",
   description:
-    "Owner-supervised contractors for concrete spalling, flat roofs, body corporate programmes, industrial coatings, and independent QA, serving Johannesburg, Pretoria, Midrand, and the East, West, and South Rand.",
+    "Owner-supervised painting contractors for interiors, exteriors, roofs, body corporates, warehouses, and industrial sites — with independent QA across Johannesburg, Pretoria, Midrand, and the East, West, and South Rand.",
   path: "/",
 });
 
@@ -41,7 +41,7 @@ export default function Home() {
 
       <FaqSection
         headingId="home-faq-heading"
-        title="Gauteng asset maintenance FAQs"
+        title="Gauteng painting FAQs"
         subtitle="Answers for trustees, facility managers, and property owners researching Maverick Painting."
         items={homeFaqs}
         schemaPath="/"

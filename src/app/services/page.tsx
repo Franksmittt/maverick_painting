@@ -4,27 +4,27 @@ import { ServicesOverview } from "@/components/services/services-overview";
 import { withOgImage } from "@/lib/page-metadata";
 
 export const metadata = withOgImage({
-  title: "Painting, Waterproofing & Structural Repair Services | Gauteng",
+  title: "Painting Services in Gauteng | Interior, Exterior & Industrial",
   description:
-    "Turn-key structural repairs, waterproofing, industrial coatings, rope access, and independent QA for body corporates, developers, and commercial assets across Johannesburg, Pretoria, and the East, West, and South Rand.",
+    "Interior, exterior, roof, body corporate, warehouse, and industrial painting programmes with independent QA across Johannesburg, Pretoria, and the East, West, and South Rand.",
   path: "/services",
 });
 
 const servicesFaq = [
   {
-    question: "What makes Maverick's structural repairs different from standard painters?",
+    question: "What painting services does Maverick offer?",
     answer:
-      "Every remedial scope starts with substrate diagnostics, engineer-approved specifications and independent QA sign-off, so defects are fixed at the structural level before we apply coatings.",
+      "We deliver interior and exterior painting, roof painting, body corporate renewals, industrial and warehouse programmes, parking garage coatings, stucco systems, road marking, high-volume airless spray, and rope access façade painting.",
   },
   {
-    question: "Do you handle waterproofing, painting and access in a single contract?",
+    question: "Do you handle residential and commercial painting in one contract?",
     answer:
-      "Yes. Our turnkey teams manage advanced access (rope, scaffold, boom lifts), waterproofing membranes and final coating systems, giving body corporates and developers one accountable partner.",
+      "Yes. Our teams programme occupied interiors, estate façades, logistics hubs, and high-access work under one accountable project manager with shared QA reporting.",
   },
   {
     question: "How do you guarantee compliance and warranties?",
     answer:
-      "We partner with leading manufacturers, document film thickness with third-party inspectors and co-sign workmanship + product guarantees ranging from 5 to 15 years.",
+      "We partner with leading manufacturers, document film thickness with third-party inspectors on agreed scopes, and co-sign workmanship and product guarantees ranging from 5 to 15 years.",
   },
   {
     question: "Which Gauteng regions do you cover?",
@@ -37,9 +37,9 @@ const servicesFaq = [
       "On agreed scopes, a separate inspector verifies surface preparation, environmental conditions, and dry film thickness, producing bi-weekly reports trustees and facility managers can defend at AGMs.",
   },
   {
-    question: "Do you provide engineer-aligned structural specifications?",
+    question: "Can you paint while a building stays occupied?",
     answer:
-      "Yes. Spalling, crack injection, and expansion joint scopes follow manufacturer and engineer requirements with documented preparation records, not cosmetic patch-and-paint shortcuts.",
+      "Yes. We plan dust, odour, and access controls for occupied homes, offices, clinics, estates, and live industrial sites, including after-hours windows when required.",
   },
 ];
 
@@ -51,7 +51,7 @@ export default function ServicesPage() {
       <FaqSection
         headingId="services-faq-heading"
         title="Services & procurement FAQs"
-        subtitle="How Maverick scopes structural, waterproofing, and coating programmes for Gauteng portfolios."
+        subtitle="How Maverick scopes painting programmes for Gauteng homes, estates, and commercial assets."
         items={servicesFaq}
         schemaPath="/services"
       />

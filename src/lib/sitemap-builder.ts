@@ -6,6 +6,7 @@ import { locationServiceMatrix } from "@/data/location-service-matrix";
 import { standaloneBlogArticles } from "@/data/standalone-blog-articles";
 import { SERVICE_DEEP_REGISTRY } from "@/data/service-deep-registry";
 import { serviceHubPages } from "@/data/service-hub-pages";
+import { isPaintingFocusedPath } from "@/lib/painting-focus";
 import { getPillars } from "@/lib/pillars";
 import { siteConfig } from "@/lib/seo";
 
@@ -56,20 +57,37 @@ function isValidIndexablePath(path: string): boolean {
 }
 
 function getHubEntries(): SitemapPathEntry[] {
-  return Object.keys(serviceHubPages).map((path) => ({
-    path: normalizePath(path),
-    changeFrequency: "weekly" as const,
-    priority: 0.85,
-  }));
+  return Object.keys(serviceHubPages)
+    .filter((path) => isPaintingFocusedPath(path))
+    .map((path) => ({
+      path: normalizePath(path),
+      changeFrequency: "weekly" as const,
+      priority: 0.85,
+    }));
 }
 
 function getSpokeEntries(): SitemapPathEntry[] {
-  return Object.values(SERVICE_DEEP_REGISTRY).map((spoke) => ({
-    path: normalizePath(spoke.meta.path),
-    changeFrequency: "weekly" as const,
-    priority: 0.8,
-  }));
+  return Object.values(SERVICE_DEEP_REGISTRY)
+    .filter((spoke) => isPaintingFocusedPath(spoke.meta.path))
+    .map((spoke) => ({
+      path: normalizePath(spoke.meta.path),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    }));
 }
+
+const RETIRED_BLOG_PILLARS = new Set(["waterproofing", "structural-remediation"]);
+
+const RETIRED_STANDALONE_BLOG_SLUGS = new Set([
+  "rising-damp-vs-condensation-gauteng",
+  "highveld-climate-concrete-roof-damage",
+  "positive-negative-side-waterproofing",
+  "parking-garage-concrete-spalling-repair",
+  "r638-food-safety-flooring-regulations",
+  "industrial-expansion-joint-failure",
+  "roof-leak-insurance-claims-maintenance",
+  "sans-10021-waterproofing",
+]);
 
 function getBlogEntries(): SitemapPathEntry[] {
   const entries: SitemapPathEntry[] = [
@@ -77,6 +95,7 @@ function getBlogEntries(): SitemapPathEntry[] {
   ];
 
   for (const pillar of getPillars()) {
+    if (RETIRED_BLOG_PILLARS.has(pillar.slug)) continue;
     entries.push({
       path: normalizePath(pillar.metadata.path ?? `/blog/${pillar.slug}`),
       changeFrequency: "weekly",
@@ -92,6 +111,7 @@ function getBlogEntries(): SitemapPathEntry[] {
   }
 
   for (const article of standaloneBlogArticles) {
+    if (RETIRED_STANDALONE_BLOG_SLUGS.has(article.slug)) continue;
     entries.push({
       path: normalizePath(article.metadata.path ?? `/blog/${article.slug}`),
       changeFrequency: "weekly",
@@ -181,4 +201,4 @@ export function buildSitemapEntries(now = new Date()): MetadataRoute.Sitemap {
 }
 
 /** Expected indexable page count for CI validation (update if routes change). */
-export const EXPECTED_SITEMAP_URL_COUNT = 137;
+export const EXPECTED_SITEMAP_URL_COUNT = 85;

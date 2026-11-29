@@ -14,7 +14,7 @@ import { withOgImage } from "@/lib/page-metadata";
 export const metadata = withOgImage({
   title: "Owner Supervised Painting Contractors | 50+ Years Experience",
   description:
-    "Established in 2004, Maverick Painting offers structural repair and specialized coatings, backed by Independent 3rd Party Quality Assurance on every high-value project.",
+    "Established in 2004, Maverick Painting delivers interior, exterior, industrial, and body corporate painting programmes across Gauteng — backed by independent third-party QA on agreed high-value projects.",
   path: "/about-us",
 });
 

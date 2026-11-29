@@ -1,11 +1,11 @@
-import { ClipboardCheck, MessageCircle, Scroll, Shield } from "lucide-react";
+import { ClipboardCheck, MessageCircle, Scroll, Paintbrush } from "lucide-react";
 import { SolutionPageLayout } from "@/components/solution-page-layout";
 import { withOgImage } from "@/lib/page-metadata";
 
 export const metadata = withOgImage({
-  title: "Body Corporate & Sectional Title Asset Maintenance | STSMA-Aligned | Maverick",
+  title: "Body Corporate Painting | STSMA-Aligned Programmes | Maverick",
   description:
-    "STSMA and CSOS-aware maintenance for Gauteng body corporates: 10-year MRRP support, independent QA, waterproofing, spalling repair, and phased painting with manufacturer-backed guarantees.",
+    "STSMA-aware exterior and common-area painting for Gauteng body corporates: phased renewals, rope access, and independent QA with manufacturer-backed guarantees.",
   path: "/solutions/for-body-corporates",
 });
 
@@ -13,12 +13,12 @@ const faqs = [
   {
     question: "What is a 10-year maintenance plan under the STSMA?",
     answer:
-      "Prescribed Management Rule 22 requires a written Maintenance, Repair and Replacement Plan (MRRP) covering major capital items over ten years, funded from the reserve fund. Maverick supplies condition data and scoped quotations to support plan updates, we do not draft legal PMR documents.",
+      "Prescribed Management Rule 22 requires a written Maintenance, Repair and Replacement Plan (MRRP) covering major capital items over ten years, funded from the reserve fund. Maverick supplies condition data and scoped painting quotations to support plan updates; we do not draft legal PMR documents.",
   },
   {
-    question: "Who pays for a leaking balcony, the owner or the body corporate?",
+    question: "How do you paint occupied sectional-title buildings?",
     answer:
-      "It depends on scheme rules, exclusive-use allocations, and where the failure occurs. Maverick documents technical cause so managing agents and attorneys can route decisions, we do not adjudicate law.",
+      "We phase elevations, coordinate resident communication, and use rope or mast access where street scaffold is impractical, keeping disruption low for occupied units.",
   },
   {
     question: "How does independent QA protect trustees?",
@@ -28,12 +28,12 @@ const faqs = [
   {
     question: "Can Maverick help update our 10-year maintenance plan?",
     answer:
-      "We supply condition surveys, photographic logs, and scoped quotations trustees can map to MRRP line items. Legal drafting of PMR documents remains with your managing agent or attorney.",
+      "We supply condition surveys, photographic logs, and scoped painting quotations trustees can map to MRRP line items. Legal drafting of PMR documents remains with your managing agent or attorney.",
   },
   {
-    question: "Do you handle waterproofing and painting in one programme?",
+    question: "Do you handle interiors and exteriors in one programme?",
     answer:
-      "Yes. Podium, balcony, and façade scopes often combine membrane renewal, spalling repair, and final coatings under one project manager with shared QA reporting.",
+      "Yes. Common-property façades, corridors, parking decks, and selected interior scopes can run under one project manager with shared QA reporting.",
   },
 ] as const;
 
@@ -43,13 +43,13 @@ export default function BodyCorporateSolutionsPage() {
       solutionKey="body-corporates"
       path="/solutions/for-body-corporates"
       breadcrumbLabel="Body corporates"
-      h1="Sectional title maintenance trustees can defend at the AGM."
-      lead="Trustees are not buying paint, they are managing fiduciary risk under the STSMA. Maverick helps execute Maintenance, Repair and Replacement Plan (MRRP) items with engineer-aligned structural work, manufacturer-backed waterproofing, phased exterior programmes, and independent third-party QA your managing agent can file."
+      h1="Sectional-title painting trustees can defend at the AGM."
+      lead="Trustees are not buying paint alone — they are managing fiduciary risk under the STSMA. Maverick delivers phased exterior and common-area painting programmes with manufacturer-backed systems and independent third-party QA your managing agent can file."
       valueProps={[
         {
           title: "STSMA & MRRP alignment",
           description:
-            "Condition surveys, photographic logs, and phased scopes that map to reserve fund planning, supporting PMR 22 without surprise special levies after the first storms.",
+            "Condition surveys, photographic logs, and phased painting scopes that map to reserve fund planning, supporting PMR 22 without surprise special levies.",
           icon: Scroll,
           accent: "secondary" as const,
         },
@@ -61,10 +61,10 @@ export default function BodyCorporateSolutionsPage() {
           accent: "tertiary" as const,
         },
         {
-          title: "Structural & waterproofing first",
+          title: "Exterior programmes that last",
           description:
-            "Spalling arrises, leaking balconies, and flat roofs are sequenced before decorative coats so the repaint is not funding repeat failures within two seasons.",
-          icon: Shield,
+            "Substrate preparation, elastomeric and high-build systems, and UV-aware product choices so the next repaint cycle is not forced by early failure.",
+          icon: Paintbrush,
           accent: "secondary" as const,
         },
         {
@@ -76,11 +76,11 @@ export default function BodyCorporateSolutionsPage() {
         },
       ]}
       narrative={{
-        heading: "Common property, exclusive use, and insurance reality",
+        heading: "Common property painting with clear documentation",
         paragraphs: [
-          "The body corporate maintains common property, including exterior walls, roofs, and shared structures, while exclusive-use areas can shift responsibility for balconies and finishes. Maverick scopes work with clear technical boundaries documented for insurers and CSOS, not vague promises.",
-          "Insurers frequently reject claims citing gradual deterioration or lack of maintenance. Manufacturer-backed systems plus independent QA create evidence of reasonable care, context only; we do not provide legal or insurance advice.",
-          "South Rand and Highveld assets face intense UV, thermal cycling, and summer storm damage. Coating and membrane choices must match exposure on north and west elevations, not a single spec recycled from another complex.",
+          "The body corporate maintains common property, including exterior walls, roofs, and shared structures. Maverick scopes painting work with clear technical boundaries documented for insurers and managing agents.",
+          "Manufacturer-backed systems plus independent QA create evidence of reasonable care for AGM packs — context only; we do not provide legal or insurance advice.",
+          "South Rand and Highveld assets face intense UV and thermal cycling. Coating choices must match exposure on north and west elevations, not a single spec recycled from another complex.",
         ],
       }}
       serviceLinks={[
@@ -90,14 +90,14 @@ export default function BodyCorporateSolutionsPage() {
           blurb: "Phased exterior programmes, rope access, and QA packs for sectional-title towers and estates.",
         },
         {
-          href: "/waterproofing/leaking-balconies",
-          label: "Leaking balcony remediation",
-          blurb: "Trustee-ready reports, low-disruption options, and coordination with structural arris repairs.",
+          href: "/painting/external-walls",
+          label: "External wall painting",
+          blurb: "Breathable and elastomeric façade coatings with access planning.",
         },
         {
-          href: "/structural-repairs/concrete-spalling",
-          label: "Concrete spalling repair",
-          blurb: "Engineer-aligned concrete cancer remediation before waterproofing and topcoats.",
+          href: "/painting/parking-garage-painting",
+          label: "Parking garage painting",
+          blurb: "Deck prep and traffic-rated coatings for common-property parking structures.",
         },
         {
           href: "/our-process-independent-qa",

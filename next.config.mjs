@@ -7,6 +7,13 @@ const nextConfig = {
         unoptimized: true,
     },
     async redirects() {
+        const toPaintingServices = (sources) =>
+            sources.map((source) => ({
+                source,
+                destination: "/painting-services",
+                permanent: true,
+            }));
+
         return [
             {
                 source: "/painting/body-corporate-painting",
@@ -16,21 +23,6 @@ const nextConfig = {
             {
                 source: "/painting/industrial-painting",
                 destination: "/painting/industrial",
-                permanent: true,
-            },
-            {
-                source: "/coatings/hygienic-food-grade-flooring",
-                destination: "/specialized-coatings/hygienic-food-grade",
-                permanent: true,
-            },
-            {
-                source: "/basement-tanking",
-                destination: "/waterproofing/basement-tanking",
-                permanent: true,
-            },
-            {
-                source: "/expansion-joints",
-                destination: "/structural-repairs/expansion-joint-sealing",
                 permanent: true,
             },
             {
@@ -44,28 +36,8 @@ const nextConfig = {
                 permanent: true,
             },
             {
-                source: "/crack-injection",
-                destination: "/structural-repairs/crack-injection",
-                permanent: true,
-            },
-            {
-                source: "/waterproofing",
-                destination: "/waterproofing-services",
-                permanent: true,
-            },
-            {
                 source: "/painting",
                 destination: "/painting-services",
-                permanent: true,
-            },
-            {
-                source: "/coatings",
-                destination: "/specialized-coatings",
-                permanent: true,
-            },
-            {
-                source: "/damp-proofing",
-                destination: "/damp-proofing-services",
                 permanent: true,
             },
             {
@@ -88,31 +60,84 @@ const nextConfig = {
                 destination: "/painting/industrial",
                 permanent: true,
             },
+            // Retired non-painting hubs and spokes → painting focus
+            ...toPaintingServices([
+                "/structural-repairs",
+                "/structural-repairs/:path*",
+                "/waterproofing-services",
+                "/waterproofing",
+                "/waterproofing/:path*",
+                "/damp-proofing-services",
+                "/damp-proofing",
+                "/damp-proofing/:path*",
+                "/specialized-coatings",
+                "/specialized-coatings/:path*",
+                "/coatings",
+                "/coatings/:path*",
+                "/coatings/hygienic-food-grade-flooring",
+                "/basement-tanking",
+                "/expansion-joints",
+                "/crack-injection",
+                "/flat-roof-waterproofing",
+                "/leaking-balconies",
+                "/concrete-spalling",
+                "/rising-damp",
+                "/epoxy-flooring",
+                // Retired location×service combos that were non-painting
+                "/locations/sandton/leaking-balconies",
+                "/locations/midrand/industrial-epoxy",
+                "/locations/centurion/hygienic-food-grade",
+                "/locations/centurion/rising-damp",
+                "/locations/pretoria-east/leaking-balconies",
+                "/locations/pretoria-east/flat-roofs",
+                "/locations/isando/hygienic-food-grade",
+                "/locations/isando/industrial-epoxy",
+                "/locations/boksburg/industrial-epoxy",
+                "/locations/germiston/concrete-spalling",
+                "/locations/kempton-park/industrial-epoxy",
+                "/locations/alberton/leaking-balconies",
+                "/locations/glenvista/leaking-balconies",
+                "/locations/roodepoort/basement-tanking",
+                "/locations/roodepoort/rising-damp",
+                "/locations/roodepoort/concrete-spalling",
+                "/locations/krugersdorp/basement-tanking",
+                "/locations/krugersdorp/rising-damp",
+            ]),
+            // Retired non-painting blog guides → main blog index
             {
-                source: "/flat-roof-waterproofing",
-                destination: "/waterproofing/flat-concrete-roofs",
+                source: "/blog/waterproofing",
+                destination: "/blog",
                 permanent: true,
             },
             {
-                source: "/leaking-balconies",
-                destination: "/waterproofing/leaking-balconies",
+                source: "/blog/waterproofing/:path*",
+                destination: "/blog",
                 permanent: true,
             },
             {
-                source: "/concrete-spalling",
-                destination: "/structural-repairs/concrete-spalling",
+                source: "/blog/structural-remediation",
+                destination: "/blog",
                 permanent: true,
             },
             {
-                source: "/rising-damp",
-                destination: "/damp-proofing/rising-damp-treatment",
+                source: "/blog/structural-remediation/:path*",
+                destination: "/blog",
                 permanent: true,
             },
-            {
-                source: "/epoxy-flooring",
-                destination: "/specialized-coatings/industrial-epoxy-flooring",
+            ...[
+                "rising-damp-vs-condensation-gauteng",
+                "highveld-climate-concrete-roof-damage",
+                "positive-negative-side-waterproofing",
+                "parking-garage-concrete-spalling-repair",
+                "r638-food-safety-flooring-regulations",
+                "industrial-expansion-joint-failure",
+                "roof-leak-insurance-claims-maintenance",
+                "sans-10021-waterproofing",
+            ].map((slug) => ({
+                source: `/blog/${slug}`,
+                destination: "/blog",
                 permanent: true,
-            },
+            })),
         ];
     },
     // SEO Checklist: React Strict Mode for better development experience and error detection

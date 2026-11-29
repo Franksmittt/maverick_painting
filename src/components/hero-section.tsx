@@ -11,11 +11,11 @@ export function HeroSection() {
       <div className="page-container relative grid grid-cols-1 gap-8 md:grid-cols-2 md:items-start md:gap-10 lg:pt-4">
         <div className="p-1 text-center md:p-0 md:text-left">
           <h1 className="mb-3 text-4xl font-extrabold uppercase leading-tight tracking-tight text-white drop-shadow-sm sm:text-5xl">
-            Gauteng Painting, Waterproofing &amp; Structural Repair Contractors.
+            Gauteng Painting Contractors for Homes, Estates &amp; Industry.
           </h1>
           <p className="mx-auto mb-3 max-w-xl text-lg font-semibold text-zinc-200 sm:text-xl md:mx-0">
-            Owner-supervised programmes for body corporates, developers, and commercial assets: concrete spalling,
-            flat roofs, industrial coatings, and IRATA rope access across Johannesburg, Pretoria, and the Rand.
+            Owner-supervised interior, exterior, roof, and industrial painting programmes for body corporates,
+            developers, and commercial assets across Johannesburg, Pretoria, and the Rand.
           </p>
           <p className="mx-auto mb-6 max-w-xl text-base font-medium leading-relaxed text-zinc-400 md:mx-0">
             Independent third-party QA on agreed scopes, so trustees and facility managers receive defensible

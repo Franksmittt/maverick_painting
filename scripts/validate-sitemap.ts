@@ -100,7 +100,8 @@ function main() {
     "/blog/stsma-10-year-maintenance-plan-guide",
     "/locations/east-rand",
     "/locations/sandton",
-    "/structural-repairs/concrete-spalling",
+    "/painting/interior-painting",
+    "/painting-services",
     "/solutions/for-body-corporates",
   ];
   for (const p of critical) {

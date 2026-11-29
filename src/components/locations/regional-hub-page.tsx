@@ -145,9 +145,9 @@ export function RegionalHubPage({ region }: RegionalHubPageProps) {
             answer: `We serve ${cities.map((c) => c.name).join(", ")} and surrounding nodes. Each city page lists local landmarks, scopes, and mobilisation detail.`,
           },
           {
-            question: "Can you combine structural, waterproofing, and painting scopes?",
+            question: "Can you combine interior, exterior, and industrial painting scopes?",
             answer:
-              "Yes. Regional programmes often sequence spalling repair, membrane renewal, and final coatings under one project manager with shared QA documentation.",
+              "Yes. Regional programmes often sequence interiors, façades, roofs, and industrial areas under one project manager with shared QA documentation.",
           },
           {
             question: "How quickly can you assess an asset in this region?",

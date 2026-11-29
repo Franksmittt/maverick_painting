@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(baseUrl), // Use normalized baseUrl for consistency
   applicationName: siteConfig.shortName,
   title: {
-    default: `${siteConfig.name} | Gauteng Painting & Waterproofing Experts`,
+    default: `${siteConfig.name} | Gauteng Painting Contractors`,
     template: `%s | ${siteConfig.shortName}`,
   },
   description: siteConfig.description,
@@ -33,21 +33,21 @@ export const metadata: Metadata = {
     locale: "en_ZA",
     url: baseUrl,
     siteName: siteConfig.name,
-    title: `${siteConfig.name} | Gauteng Painting & Waterproofing Experts`,
+    title: `${siteConfig.name} | Gauteng Painting Contractors`,
     description: siteConfig.description,
     images: [
       {
         url: defaultOgImage,
         width: 1200,
         height: 628,
-        alt: "Maverick Painting Contractors - Structural repairs, coatings and waterproofing",
+        alt: "Maverick Painting Contractors - Interior, exterior and industrial painting",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     site: "@maverickpainting",
-    title: `${siteConfig.name} | Gauteng Painting & Waterproofing Experts`,
+    title: `${siteConfig.name} | Gauteng Painting Contractors`,
     description: siteConfig.description,
     images: [defaultOgImage],
   },

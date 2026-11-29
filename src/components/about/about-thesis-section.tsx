@@ -10,18 +10,17 @@ export function AboutThesisSection() {
           <div>
             <p className="type-phase mb-3">Our core thesis</p>
             <h2 id="about-thesis-heading" className="type-h2 mb-4 uppercase">
-              We don&apos;t just paint over problems.
+              Painting programmes that last.
             </h2>
             <p className="type-lead mb-6 text-zinc-400">
-              We pivot the conversation from cosmetic painting to structural protection. Visible cracks, spalling, and
-              damp are symptoms of deeper asset failure. Maverick handles defect identification, structural repairs,
-              waterproofing, and specialized coatings as a turn-key programme.
+              We focus on preparation, manufacturer-backed paint systems, and verifiable QA — so interiors, façades,
+              roofs, and industrial assets look right and hold up under Gauteng conditions.
             </p>
             <Link
-              href="/structural-repairs"
+              href="/painting-services"
               className="inline-block border-b border-secondary pb-1 text-sm font-semibold text-secondary transition hover:text-white"
             >
-              Explore structural repair services →
+              Explore painting services →
             </Link>
           </div>
 

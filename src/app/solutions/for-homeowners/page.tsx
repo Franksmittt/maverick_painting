@@ -1,25 +1,15 @@
-import { CheckSquare, Clock, Shield, Users } from "lucide-react";
+import { CheckSquare, Clock, Paintbrush, Users } from "lucide-react";
 import { SolutionPageLayout } from "@/components/solution-page-layout";
 import { withOgImage } from "@/lib/page-metadata";
 
 export const metadata = withOgImage({
-  title: "Premium Home Painting & Structural Protection Gauteng | Maverick",
+  title: "Premium Home Painting Gauteng | Interior, Exterior & Roof | Maverick",
   description:
-    "High-end residential painting with rising damp diagnostics, roof and balcony waterproofing, and manufacturer-backed finishes for Gauteng estates and townhouses, documented QA optional on larger scopes.",
+    "High-end residential painting for Gauteng estates and townhouses: low-VOC interiors, exterior façades, roof painting, and optional documented QA on larger scopes.",
   path: "/solutions/for-homeowners",
 });
 
 const faqs = [
-  {
-    question: "Is rising damp the same as a roof leak?",
-    answer:
-      "No. Rising damp moves through masonry via capillaries with salt tide marks; roof leaks are lateral or gravitational. We diagnose before recommending chemical DPC injection or membrane renewal.",
-  },
-  {
-    question: "How long until we can repaint after damp treatment?",
-    answer:
-      "Masonry must equilibrate after injection and replastering. We publish drying curves and compatible primer windows, decoration before stabilisation voids most promises.",
-  },
   {
     question: "Do you use low-VOC paints indoors?",
     answer:
@@ -28,17 +18,27 @@ const faqs = [
   {
     question: "Can you repair cracks before painting exterior walls?",
     answer:
-      "Yes. We classify cracks as cosmetic or structural, implement injection or flexible fillers where required, and only then apply UV-stable façade coatings suited to Gauteng thermal cycling.",
+      "Yes. We assess cracks, implement flexible fillers where appropriate, and only then apply UV-stable façade coatings suited to Gauteng thermal cycling.",
   },
   {
-    question: "Do you waterproof flat roofs and balconies on homes?",
+    question: "Do you paint roofs as well as walls?",
     answer:
-      "Yes. We specify torch-on, liquid, or hybrid membranes after moisture and adhesion testing, with maintenance guidance for insurance and bond files.",
+      "Yes. Tile, IBR, and compatible roof coating systems after sound substrate preparation, including heat-reflective options for Highveld exposure.",
+  },
+  {
+    question: "How long does a typical home exterior take?",
+    answer:
+      "Most freestanding homes complete in days to a couple of weeks depending on storeys, access, weather, and prep volume. We confirm a programme after the site assessment.",
+  },
+  {
+    question: "Do you work in occupied homes?",
+    answer:
+      "Yes. Dust-controlled prep, room sequencing, and after-hours windows keep disruption manageable for families still living on site.",
   },
   {
     question: "How do I book a home assessment?",
     answer:
-      "Contact us with your address and photos of the defect. We typically schedule a site visit within a few business days and provide a scoped quotation with system recommendations.",
+      "Contact us with your address and photos of the areas to paint. We typically schedule a site visit within a few business days and provide a scoped quotation with system recommendations.",
   },
 ] as const;
 
@@ -48,14 +48,14 @@ export default function HomeownerSolutionsPage() {
       solutionKey="homeowners"
       path="/solutions/for-homeowners"
       breadcrumbLabel="Homeowners"
-      h1="Protect your home from Gauteng weather, not just refresh the colour."
-      lead="On the Highveld, UV, thermal cycling, and summer storms destroy generic paint and hardware-store waterproofing within seasons. Maverick diagnoses moisture and structural drivers first, then applies manufacturer-backed systems so your investment is protected, not cosmetically masked."
+      h1="Home painting that stands up to Gauteng weather."
+      lead="On the Highveld, UV and thermal cycling destroy generic paint within seasons. Maverick prepares properly, then applies manufacturer-backed interior, exterior, and roof systems so your investment looks right and lasts."
       valueProps={[
         {
-          title: "Diagnostics before decoration",
+          title: "Preparation before colour",
           description:
-            "Rising damp, condensation, and roof leaks are separated with moisture profiling so you do not pay for the wrong remedy.",
-          icon: Shield,
+            "Surface repair, priming, and product choice matched to substrate — not a single tin recycled across every elevation.",
+          icon: Paintbrush,
           accent: "secondary" as const,
         },
         {
@@ -81,23 +81,23 @@ export default function HomeownerSolutionsPage() {
         },
       ]}
       narrative={{
-        heading: "West Rand damp, estate façades, and roof reality",
+        heading: "Estate façades, interiors, and roofs",
         paragraphs: [
-          "Homeowners in Roodepoort, Krugersdorp, and legacy suburbs often face capillary moisture and subsidence-related cracking, not problems solved by exterior paint alone. We coordinate damp proofing, tanking, and structural notes where needed before decorative programmes.",
+          "Homeowners in Roodepoort, Krugersdorp, Sandton estates, and South Rand townhouses need finishes that survive Highveld UV — not hardware-store shortcuts.",
           "Estate and townhouse complexes may still require HOA colour approval and security inductions. We supply mock-ups and phased access plans that respect community rules.",
-          "Heat-reflective roof coatings and compatible waterproofing stacks extend service life when applied after sound substrate preparation, especially on top-floor units exposed to full Highveld sun.",
+          "Heat-reflective roof coatings and durable exterior systems extend service life when applied after sound substrate preparation, especially on top-floor and west-facing elevations.",
         ],
       }}
       serviceLinks={[
         {
-          href: "/damp-proofing/rising-damp-treatment",
-          label: "Rising damp treatment",
-          blurb: "Chemical DPC injection and salt-retardant replastering after diagnosis.",
-        },
-        {
           href: "/painting/interior-painting",
           label: "Interior painting",
           blurb: "Dustless prep and premium finishes for occupied homes.",
+        },
+        {
+          href: "/painting/external-walls",
+          label: "External wall painting",
+          blurb: "Elastomeric and breathable façade systems for Highveld exposure.",
         },
         {
           href: "/painting/roof-painting",
@@ -105,9 +105,9 @@ export default function HomeownerSolutionsPage() {
           blurb: "Tile, IBR, and membrane-compatible protective roof systems.",
         },
         {
-          href: "/waterproofing/leaking-balconies",
-          label: "Leaking balconies",
-          blurb: "Remediation for sectional-title and freehold balcony slabs.",
+          href: "/painting/stucco-wall-coatings",
+          label: "Stucco & wall coatings",
+          blurb: "Textured and elastomeric finishes for estate façades.",
         },
       ]}
       faqs={faqs}
