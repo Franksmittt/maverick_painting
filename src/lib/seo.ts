@@ -61,7 +61,8 @@ export const siteConfig = {
   twitterHandle: "@maverickpainting",
   social: {
     linkedin: "https://www.linkedin.com/company/maverickpainting",
-    facebook: "https://www.facebook.com/people/Maverick-Painting/61586004524227/",
+    /** Canonical Facebook Page (same id as the people/ URL). */
+    facebook: "https://www.facebook.com/profile.php?id=61586004524227",
     instagram: "https://www.instagram.com/maverickpainting",
   } satisfies SocialProfiles,
   /** Service-area business — no public walk-in office; maps to Gauteng coverage. */

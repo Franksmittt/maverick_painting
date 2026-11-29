@@ -10,12 +10,12 @@ export type HomeFeaturedService = {
 
 export const HOME_VISUAL_STRIP = [
   {
-    src: "/images/painting-interior-01.jpg",
-    alt: "Interior painting programme in a Gauteng commercial space",
+    src: "/images/brand/stucco-walls-dining.jpg",
+    alt: "Stucco wall finish in a modern Gauteng dining interior",
   },
   {
-    src: "/images/painting-external-walls-01.jpg",
-    alt: "Exterior wall painting on a Gauteng building façade",
+    src: "/images/brand/epoxy-floors.jpg",
+    alt: "Epoxy floor coating application by Maverick Painters",
   },
   {
     src: "/images/painting-body-corporate-estate.jpg",
