@@ -2,9 +2,9 @@ import { withOgImage } from "@/lib/page-metadata";
 import { ContactPageContent } from "@/components/contact/contact-page-content";
 
 export const metadata = withOgImage({
-  title: "Get a Professional Painting, Structural Repair Quote | Contact Maverick",
+  title: "Contact Maverick Painters | Free Painting Quote Gauteng",
   description:
-    "Contact Maverick Painting for a free site assessment and comprehensive quote. Specialized solutions for Body Corporates, Developers, and high-value properties in Gauteng, South Africa.",
+    "Contact Maverick Painters for a free site assessment and quote. Interior, exterior, stucco, industrial painting, and epoxy floors for body corporates, homes, and commercial assets across Gauteng.",
   path: "/contact",
 });
 

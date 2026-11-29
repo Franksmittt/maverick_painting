@@ -2,16 +2,18 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Facebook, Linkedin, MessageCircle } from "lucide-react";
+import { MaverickWordmark } from "@/components/brand/maverick-wordmark";
 import * as D from "@/components/layout/footer-data";
+import { siteConfig } from "@/lib/seo";
 
 const linkClass = "text-[13px] text-zinc-400 transition-colors duration-200 hover:text-white";
 
 function LogoBlock() {
   return (
-    <Link href="/" className="group inline-flex items-center gap-2.5">
+    <div className="inline-flex items-center gap-2.5">
       <svg
-        className="h-7 w-7 shrink-0"
-        fill="#A9D834"
+        className="h-7 w-7 shrink-0 text-tertiary"
+        fill="currentColor"
         viewBox="0 0 463 463"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden
@@ -20,10 +22,8 @@ function LogoBlock() {
           <path d={D.FOOTER_LOGO_PATH} />
         </g>
       </svg>
-      <span className="text-xl font-extrabold tracking-tight text-white transition group-hover:text-zinc-100">
-        MAVERICK
-      </span>
-    </Link>
+      <MaverickWordmark size="sm" />
+    </div>
   );
 }
 
@@ -80,6 +80,15 @@ export function Footer() {
             >
               Independent QA process
             </Link>
+            <a
+              href={siteConfig.social.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-fit items-center gap-2 rounded-md border border-secondary/35 bg-secondary/10 px-3 py-1.5 text-xs font-semibold text-secondary transition hover:border-secondary/50 hover:bg-secondary/15"
+            >
+              <Facebook className="h-3.5 w-3.5" aria-hidden />
+              Follow on Facebook
+            </a>
             <div className="pt-1">
               <SocialRow />
             </div>

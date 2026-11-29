@@ -126,14 +126,16 @@ export default function RootLayout({
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Owner Supervised Painting, Structural Repairs & Waterproofing",
+    name: "Owner Supervised Painting, Stucco Finishes & Industrial Coatings",
     provider: { "@id": organizationId },
     areaServed: siteConfig.serviceAreas,
     serviceType: [
-      "Commercial & Industrial Painting",
-      "Body Corporate Asset Maintenance",
-      "Structural & Concrete Repairs",
-      "Waterproofing & Damp Proofing",
+      "Interior & Exterior Painting",
+      "Stucco & Decorative Wall Finishes",
+      "Body Corporate Painting",
+      "Industrial & Warehouse Painting",
+      "Epoxy Floor Coatings",
+      "Roof Painting",
       "High-Access Rope Painting",
     ],
   };

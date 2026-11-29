@@ -4,10 +4,12 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Phone } from "lucide-react";
+import { Facebook, Phone } from "lucide-react";
 import { MobileNav } from "@/components/layout/mobile-nav";
+import { MaverickWordmark } from "@/components/brand/maverick-wordmark";
 import { PRIMARY_NAV } from "@/data/site-navigation";
 import { nap } from "@/lib/nap";
+import { siteConfig } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -24,10 +26,7 @@ export function Header() {
     >
       <div className="page-container">
         <div className="flex items-center justify-between h-20">
-          <Link
-            href="/"
-            className="flex-shrink-0 flex items-center text-white rounded-lg p-1 transition duration-300 hover:text-secondary space-x-2"
-          >
+          <div className="flex flex-shrink-0 items-center gap-2 rounded-lg p-1">
             <svg
               className="h-7 w-7 shrink-0 origin-bottom text-secondary fill-current motion-reduce:animate-none animate-roller-wiggle-slow"
               height="800px"
@@ -44,8 +43,9 @@ export function Header() {
                 <path d="m247.5,416c-1.98,0-3.91,0.8-5.3,2.2-1.4,1.39-2.2,3.319-2.2,5.3 0,1.97 0.8,3.91 2.2,5.3 1.39,1.4 3.33,2.2 5.3,2.2 1.97,0 3.91-0.8 5.3-2.2 1.4-1.4 2.2-3.33 2.2-5.3 0-1.971-0.8-3.91-2.2-5.3-1.39-1.4-3.33-2.2-5.3-2.2z" />
               </g>
             </svg>
-            <span className="font-extrabold text-2xl tracking-tight leading-none text-white">MAVERICK</span>
-          </Link>
+            <MaverickWordmark className="hidden sm:inline-flex" />
+            <MaverickWordmark className="sm:hidden" showPainters={false} />
+          </div>
 
           <nav className="hidden md:flex flex-grow justify-center px-4 space-x-4">
             {navItems.map((item) => (
@@ -59,7 +59,7 @@ export function Header() {
             ))}
           </nav>
 
-          <div className="hidden md:flex space-x-6 items-center flex-shrink-0">
+          <div className="hidden md:flex space-x-4 items-center flex-shrink-0 lg:space-x-6">
             <Link
               href={nap.phone.tel}
               className="flex items-center text-white/90 transition duration-300 hover:text-secondary space-x-2"
@@ -74,6 +74,17 @@ export function Header() {
                 </span>
               </div>
             </Link>
+
+            <a
+              href={siteConfig.social.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Maverick Painters on Facebook"
+              className="inline-flex items-center gap-2 rounded-lg border border-secondary/40 px-3 py-2 text-sm font-semibold text-secondary transition hover:border-secondary hover:bg-secondary/10"
+            >
+              <Facebook className="h-4 w-4" aria-hidden />
+              <span className="hidden lg:inline">Facebook</span>
+            </a>
 
             <Button
               asChild

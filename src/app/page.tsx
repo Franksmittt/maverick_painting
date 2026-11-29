@@ -5,6 +5,7 @@ import { HomeAudienceStrip } from "@/components/home/home-audience-strip";
 import { HomeServicePillars } from "@/components/home/home-service-pillars";
 import { HomeVisualStrip } from "@/components/home/home-visual-strip";
 import { HomeFeaturedServices } from "@/components/home/home-featured-services";
+import { HomeFacebookStrip } from "@/components/home/home-facebook-strip";
 import { HomeLocationsNav } from "@/components/home/home-locations-nav";
 import { CtaStripModule } from "@/components/cta-strip-module";
 import { ProjectShowcaseModule } from "@/components/project-showcase-module";
@@ -32,6 +33,7 @@ export default function Home() {
       <HomeServicePillars />
       <HomeVisualStrip />
       <HomeFeaturedServices />
+      <HomeFacebookStrip />
       <HomeLocationsNav />
 
       <CtaStripModule />
