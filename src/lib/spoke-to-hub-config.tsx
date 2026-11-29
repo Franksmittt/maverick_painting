@@ -432,7 +432,7 @@ const SPOKE_PARENT_HUB: Record<ServiceSpokeId, string> = {
   "crack-injection": "/structural-repairs",
   "expansion-joint-sealing": "/structural-repairs",
   "rising-damp-treatment": "/damp-proofing-services",
-  "industrial-epoxy-flooring": "/specialized-coatings",
+  "industrial-epoxy-flooring": "/painting-services",
   "cemcrete-floors": "/specialized-coatings",
   "wall-cladding": "/specialized-coatings",
   "cemcrete-external-walls": "/specialized-coatings",

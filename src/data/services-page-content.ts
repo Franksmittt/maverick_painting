@@ -54,6 +54,7 @@ const SPOKE_IMAGES: Record<string, string> = {
   "/access-solutions/rope-access-painting": "/images/access-rope-access-01.jpg",
   "/painting/roof-painting": "/images/painting-roof-painting-01.jpg",
   "/painting/warehouse-painting": "/images/painting-warehouse-01.jpg",
+  "/painting/epoxy-floors": "/images/coatings-industrial-epoxy-completed-floor.jpg",
   "/painting/parking-garage-painting": "/images/painting-parking-garage-01.jpg",
   "/painting/stucco-wall-coatings": "/images/painting-stucco-01.jpg",
   "/painting/road-marking": "/images/painting-road-marking-01.jpg",
@@ -80,6 +81,8 @@ const SPOKE_DESCRIPTIONS: Record<string, string> = {
     "Heat-reflective coatings and membrane-compatible roof protection courses.",
   "/painting/warehouse-painting":
     "Industrial interior coatings and production-friendly phasing for logistics sites.",
+  "/painting/epoxy-floors":
+    "Heavy-duty epoxy and polyurethane floors for warehouses, factories, and logistics hubs.",
   "/painting/parking-garage-painting":
     "Deck prep and traffic-rated coatings for parking structures.",
   "/painting/stucco-wall-coatings":

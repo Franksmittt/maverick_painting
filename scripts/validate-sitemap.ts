@@ -99,8 +99,11 @@ function main() {
     "/blog",
     "/blog/stsma-10-year-maintenance-plan-guide",
     "/locations/east-rand",
+    "/locations/west-rand",
     "/locations/sandton",
+    "/locations/roodepoort",
     "/painting/interior-painting",
+    "/painting/epoxy-floors",
     "/painting-services",
     "/solutions/for-body-corporates",
   ];

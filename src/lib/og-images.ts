@@ -28,6 +28,7 @@ const OG_BY_PATH: Record<string, string> = {
   "/waterproofing/torch-on-liquid-membranes": "/images/waterproofing-torch-on-liquid-01.jpg",
   "/damp-proofing/rising-damp-treatment": "/images/gallery/maverick-gallery-06.jpg",
   "/specialized-coatings/industrial-epoxy-flooring": "/images/coatings-industrial-epoxy-completed-floor.jpg",
+  "/painting/epoxy-floors": "/images/coatings-industrial-epoxy-completed-floor.jpg",
   "/specialized-coatings/cemcrete-floors": "/images/coatings-cemcrete-floors-01.jpg",
   "/specialized-coatings/wall-cladding": "/images/coatings-wall-cladding-01.jpg",
   "/specialized-coatings/cemcrete-external-walls": "/images/coatings-cemcrete-external-walls-01.jpg",

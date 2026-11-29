@@ -14,7 +14,7 @@ import { withOgImage } from "@/lib/page-metadata";
 export const metadata = withOgImage({
   title: "Gauteng Painting Locations | East, West, South & Central Rand",
   description:
-    "Maverick Painting serves Sandton, Midrand, Boksburg, Roodepoort, Alberton, and 17+ Gauteng nodes with interior, exterior, industrial, and body corporate painting — plus independent QA by region.",
+    "Maverick Painters serves Sandton, Midrand, Boksburg, Roodepoort, Alberton, and 17+ Gauteng nodes with interior, exterior, industrial, epoxy, and body corporate painting.",
   path: "/locations",
 });
 
@@ -27,12 +27,12 @@ const locationsFaq = [
   {
     question: "Do you offer localised painting pages?",
     answer:
-      "Yes. High-intent combinations, such as body corporate painting in Sandton or warehouse painting in Isando, have dedicated local pages that link to full technical methodologies and independent QA documentation.",
+      "Yes. High-intent combinations — such as body corporate painting in Sandton, warehouse painting in Isando, or exterior painting in Roodepoort — have dedicated local pages that link to full methodologies and quote CTAs.",
   },
   {
-    question: "How quickly can you assess an asset?",
+    question: "How quickly can you assess a property?",
     answer:
-      "Subject to access and safety file requirements, condition assessments are typically scheduled within a few business days. Photographic packs support trustee AGMs, insurer reviews, and MRRP updates.",
+      "Subject to access and safety file requirements, condition assessments are typically scheduled within a few business days. WhatsApp photos of the site help us quote faster.",
   },
   {
     question: "Do you supply documentation for trustees or insurers?",
@@ -40,9 +40,9 @@ const locationsFaq = [
       "On agreed scopes we provide photographic condition packs, manufacturer data sheet adherence records, and third-party QA reports supporting MRRP updates and maintenance-of-cover arguments.",
   },
   {
-    question: "Which services are available on local pages?",
+    question: "Which painting services appear on local pages?",
     answer:
-      "High-intent combinations include body corporate painting, rope access, commercial painting, industrial painting, warehouse painting, stucco coatings, and road marking, each linking to full technical methodologies.",
+      "High-intent combinations include body corporate, rope access, commercial, industrial, warehouse, epoxy floors, stucco, exterior, interior, roof painting, and line marking — each linking to the full service page.",
   },
 ] as const;
 
