@@ -25,19 +25,19 @@ export const serviceDeepRegistryB: Pick<
 > = {
   "industrial-epoxy-flooring": {
     meta: {
-      title: "Industrial Epoxy & Polyurethane Flooring Gauteng | Maverick",
+      title: "Epoxy Flooring Gauteng | Industrial & Warehouse Floors",
       description:
         "Heavy-duty epoxy and polyurethane floor screeds for warehouses, logistics hubs, and manufacturing: CSP profiling, moisture mitigation, chemical resistance, line marking, and manufacturer-backed QA.",
-      path: "/specialized-coatings/industrial-epoxy-flooring",
+      path: "/painting/epoxy-floors",
     },
     h1: "Industrial epoxy & polyurethane flooring systems",
-    eyebrow: "Specialized coatings",
+    eyebrow: "Painting & coatings",
     heroLead:
       "Forklift traffic, chemical washdowns, and thermal shock destroy generic concrete sealers. Maverick installs industrial resin screeds and coatings specified for your exposure class, with substrate preparation, dew-point discipline, and film-build verification treated as non-negotiable programme items, not line items to squeeze at the end of the job.",
     breadcrumbs: [
       { label: "Services", href: "/services" },
-      { label: "Specialized coatings", href: "/specialized-coatings" },
-      { label: "Industrial epoxy flooring", href: "/specialized-coatings/industrial-epoxy-flooring" },
+      { label: "Painting services", href: "/painting-services" },
+      { label: "Epoxy flooring", href: "/painting/epoxy-floors" },
     ],
     schemaServiceName: "Industrial epoxy and polyurethane flooring",
     schemaServiceDescription:
@@ -139,9 +139,9 @@ export const serviceDeepRegistryB: Pick<
       },
     ],
     relatedServices: [
-      { href: "/specialized-coatings/hygienic-food-grade", label: "Hygienic food-grade flooring" },
       { href: "/painting/warehouse-painting", label: "Warehouse painting" },
-      { href: "/specialized-coatings", label: "Specialized coatings hub" },
+      { href: "/painting/industrial", label: "Industrial painting" },
+      { href: "/painting/road-marking", label: "Line marking" },
       { href: "/contact", label: "Request a flooring survey" },
     ],
   },
@@ -236,7 +236,7 @@ export const serviceDeepRegistryB: Pick<
       },
     ],
     relatedServices: [
-      { href: "/specialized-coatings/industrial-epoxy-flooring", label: "Epoxy floors" },
+      { href: "/painting/epoxy-floors", label: "Epoxy floors" },
       { href: "/painting/internal-walls", label: "Internal walls" },
       { href: "/specialized-coatings/wall-cladding", label: "Wall cladding" },
       { href: "/specialized-coatings", label: "Specialized coatings hub" },
@@ -558,7 +558,7 @@ export const serviceDeepRegistryB: Pick<
       },
     ],
     relatedServices: [
-      { href: "/specialized-coatings/industrial-epoxy-flooring", label: "Industrial epoxy & PU floors" },
+      { href: "/painting/epoxy-floors", label: "Industrial epoxy & PU floors" },
       { href: "/specialized-coatings/industrial-corrosion-control", label: "Industrial corrosion control" },
       { href: "/painting/industrial", label: "Industrial & factory painting" },
       { href: "/blog/industrial/fast-curing-floors", label: "Fast-curing plant flooring guide" },
@@ -776,7 +776,7 @@ export const serviceDeepRegistryB: Pick<
       },
     ],
     relatedServices: [
-      { href: "/specialized-coatings/industrial-epoxy-flooring", label: "Industrial epoxy flooring" },
+      { href: "/painting/epoxy-floors", label: "Epoxy flooring" },
       { href: "/painting/industrial", label: "Industrial & factory painting" },
       { href: "/blog/industrial/zinc-primer-corrosion-control", label: "Corrosion technical guide" },
       { href: "/specialized-coatings", label: "Specialized coatings hub" },
@@ -1021,7 +1021,7 @@ export const serviceDeepRegistryB: Pick<
     ],
     relatedServices: [
       { href: "/specialized-coatings/industrial-corrosion-control", label: "Industrial corrosion control" },
-      { href: "/specialized-coatings/industrial-epoxy-flooring", label: "Industrial resin flooring" },
+      { href: "/painting/epoxy-floors", label: "Industrial resin flooring" },
       { href: "/painting/warehouse-painting", label: "Warehouse painting" },
       { href: "/blog/industrial/zinc-primer-corrosion-control", label: "Corrosion technical guide" },
       { href: "/contact", label: "Request an industrial survey" },
@@ -1936,7 +1936,7 @@ export const serviceDeepRegistryB: Pick<
       },
     ],
     relatedServices: [
-      { href: "/specialized-coatings/industrial-epoxy-flooring", label: "Industrial epoxy flooring" },
+      { href: "/painting/epoxy-floors", label: "Epoxy flooring" },
       { href: "/painting/industrial", label: "Industrial painting" },
       { href: "/painting-services", label: "Painting services hub" },
     ],

@@ -1,7 +1,7 @@
 # Maverick Painting Sitemap, 2026-11-29
 # Submit this index URL in Google Search Console:
 # https://www.maverickpainting.co.za/sitemap.xml
-# Total URLs: 85
+# Total URLs: 107
 
 https://www.maverickpainting.co.za
 https://www.maverickpainting.co.za/about-us
@@ -24,47 +24,69 @@ https://www.maverickpainting.co.za/gallery
 https://www.maverickpainting.co.za/locations
 https://www.maverickpainting.co.za/locations/alberton
 https://www.maverickpainting.co.za/locations/alberton/body-corporate
+https://www.maverickpainting.co.za/locations/alberton/exterior-painting
 https://www.maverickpainting.co.za/locations/benoni
+https://www.maverickpainting.co.za/locations/benoni/body-corporate
 https://www.maverickpainting.co.za/locations/benoni/industrial-painting
 https://www.maverickpainting.co.za/locations/benoni/rope-access
 https://www.maverickpainting.co.za/locations/boksburg
+https://www.maverickpainting.co.za/locations/boksburg/epoxy-floors
 https://www.maverickpainting.co.za/locations/boksburg/industrial-painting
 https://www.maverickpainting.co.za/locations/boksburg/road-marking
 https://www.maverickpainting.co.za/locations/central
 https://www.maverickpainting.co.za/locations/centurion
+https://www.maverickpainting.co.za/locations/centurion/epoxy-floors
+https://www.maverickpainting.co.za/locations/centurion/industrial-painting
 https://www.maverickpainting.co.za/locations/east-rand
 https://www.maverickpainting.co.za/locations/ebotse-estate
 https://www.maverickpainting.co.za/locations/ebotse-estate/body-corporate
+https://www.maverickpainting.co.za/locations/ebotse-estate/stucco-coatings
 https://www.maverickpainting.co.za/locations/germiston
+https://www.maverickpainting.co.za/locations/germiston/epoxy-floors
 https://www.maverickpainting.co.za/locations/germiston/industrial-painting
 https://www.maverickpainting.co.za/locations/glenvista
 https://www.maverickpainting.co.za/locations/glenvista/body-corporate
+https://www.maverickpainting.co.za/locations/glenvista/roof-painting
 https://www.maverickpainting.co.za/locations/isando
+https://www.maverickpainting.co.za/locations/isando/epoxy-floors
 https://www.maverickpainting.co.za/locations/isando/road-marking
 https://www.maverickpainting.co.za/locations/isando/warehouse-painting
 https://www.maverickpainting.co.za/locations/johannesburg-north
 https://www.maverickpainting.co.za/locations/johannesburg-north/body-corporate
+https://www.maverickpainting.co.za/locations/johannesburg-north/interior-painting
 https://www.maverickpainting.co.za/locations/kempton-park
+https://www.maverickpainting.co.za/locations/kempton-park/epoxy-floors
 https://www.maverickpainting.co.za/locations/kempton-park/warehouse-painting
 https://www.maverickpainting.co.za/locations/krugersdorp
+https://www.maverickpainting.co.za/locations/krugersdorp/commercial-painting
+https://www.maverickpainting.co.za/locations/krugersdorp/exterior-painting
+https://www.maverickpainting.co.za/locations/krugersdorp/industrial-painting
 https://www.maverickpainting.co.za/locations/meyersdal-estate
 https://www.maverickpainting.co.za/locations/meyersdal-estate/body-corporate
 https://www.maverickpainting.co.za/locations/meyersdal-estate/stucco-coatings
 https://www.maverickpainting.co.za/locations/midrand
 https://www.maverickpainting.co.za/locations/midrand/commercial-painting
+https://www.maverickpainting.co.za/locations/midrand/epoxy-floors
 https://www.maverickpainting.co.za/locations/pretoria-east
+https://www.maverickpainting.co.za/locations/pretoria-east/exterior-painting
+https://www.maverickpainting.co.za/locations/pretoria-east/roof-painting
 https://www.maverickpainting.co.za/locations/roodepoort
+https://www.maverickpainting.co.za/locations/roodepoort/exterior-painting
+https://www.maverickpainting.co.za/locations/roodepoort/interior-painting
+https://www.maverickpainting.co.za/locations/roodepoort/roof-painting
 https://www.maverickpainting.co.za/locations/sandton
 https://www.maverickpainting.co.za/locations/sandton/body-corporate
 https://www.maverickpainting.co.za/locations/sandton/rope-access
 https://www.maverickpainting.co.za/locations/serengeti-estate
 https://www.maverickpainting.co.za/locations/serengeti-estate/body-corporate
+https://www.maverickpainting.co.za/locations/serengeti-estate/stucco-coatings
 https://www.maverickpainting.co.za/locations/south-rand
 https://www.maverickpainting.co.za/locations/west-rand
 https://www.maverickpainting.co.za/our-process-independent-qa
 https://www.maverickpainting.co.za/painting-services
 https://www.maverickpainting.co.za/painting/body-corporate
 https://www.maverickpainting.co.za/painting/commercial-painting
+https://www.maverickpainting.co.za/painting/epoxy-floors
 https://www.maverickpainting.co.za/painting/external-walls
 https://www.maverickpainting.co.za/painting/high-volume-commercial-painting
 https://www.maverickpainting.co.za/painting/industrial

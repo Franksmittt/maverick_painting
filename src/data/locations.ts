@@ -9,15 +9,18 @@ export type ServiceLocation = {
   primaryServiceLinks: { href: string; label: string }[];
 };
 
-const defaultLinks = {
-  structural: { href: "/structural-repairs", label: "Structural repairs" },
-  waterproofing: { href: "/waterproofing-services", label: "Waterproofing" },
+const links = {
   bodyCorporate: { href: "/painting/body-corporate", label: "Body corporate painting" },
   industrial: { href: "/painting/industrial", label: "Industrial painting" },
-  epoxy: { href: "/specialized-coatings/industrial-epoxy-flooring", label: "Industrial flooring" },
-  damp: { href: "/damp-proofing/rising-damp-treatment", label: "Rising damp treatment" },
-  tanking: { href: "/waterproofing/basement-tanking", label: "Basement tanking" },
-  rope: { href: "/access-solutions/rope-access-painting", label: "Rope access" },
+  warehouse: { href: "/painting/warehouse-painting", label: "Warehouse painting" },
+  epoxy: { href: "/painting/epoxy-floors", label: "Epoxy flooring" },
+  interior: { href: "/painting/interior-painting", label: "Interior painting" },
+  exterior: { href: "/painting/external-walls", label: "Exterior painting" },
+  roof: { href: "/painting/roof-painting", label: "Roof painting" },
+  rope: { href: "/access-solutions/rope-access-painting", label: "Rope access painting" },
+  stucco: { href: "/painting/stucco-wall-coatings", label: "Stucco wall coatings" },
+  commercial: { href: "/painting/commercial-painting", label: "Commercial painting" },
+  roadMarking: { href: "/painting/road-marking", label: "Line marking" },
 };
 
 export const serviceLocations: ServiceLocation[] = [
@@ -25,61 +28,61 @@ export const serviceLocations: ServiceLocation[] = [
     slug: "midrand",
     name: "Midrand",
     region: "central",
-    metaTitle: "Commercial Painting & Waterproofing Contractors Midrand",
+    metaTitle: "Painting Contractors Midrand | Commercial & Body Corporate",
     metaDescription:
-      "Structural repairs, waterproofing, and painting in Midrand with independent QA. Waterfall City, Kyalami, and logistics nodes.",
+      "Owner-supervised painting in Midrand — interiors, exteriors, warehouses, and body corporate programmes around Waterfall City, Kyalami, and the N1 corridor.",
     landmarks: ["Waterfall City", "Mall of Africa", "Kyalami Business Park"],
     regionalNarrative:
-      "Midrand combines logistics parks, sectional-title growth, and premium commercial assets along the N1. Maverick programmes pair waterproofing, spalling repair, and phased painting with third-party QA for body corporates and facility managers.",
-    primaryServiceLinks: [defaultLinks.bodyCorporate, defaultLinks.waterproofing, defaultLinks.structural],
+      "Midrand mixes logistics parks, sectional-title growth, and commercial nodes along the N1. Maverick runs phased interior and exterior painting, warehouse coatings, and trustee-ready body corporate programmes with independent QA on agreed scopes.",
+    primaryServiceLinks: [links.commercial, links.bodyCorporate, links.warehouse],
   },
   {
     slug: "sandton",
     name: "Sandton",
     region: "central",
-    metaTitle: "Sandton Body Corporate Painting & Asset Maintenance",
+    metaTitle: "Sandton Painting Contractors | Body Corporate & High-Rise",
     metaDescription:
-      "Sectional-title and commercial asset maintenance in Sandton: rope access, waterproofing, spalling repair, and STSMA-aligned documentation with independent QA.",
+      "Body corporate and commercial painting in Sandton with rope access, low-disruption phasing, and independent QA for trustees and facility managers.",
     landmarks: ["Sandton City", "The Leonardo", "Alice Lane Precinct"],
     regionalNarrative:
-      "Sandton towers and sectional-title stock demand rope access, podium waterproofing, and trustee-ready QA files. We phase high-rise programmes to reduce street scaffold and security exposure while documenting film build for AGMs.",
-    primaryServiceLinks: [defaultLinks.bodyCorporate, defaultLinks.rope, defaultLinks.waterproofing],
+      "Sandton towers and sectional-title stock need discreet access, after-hours options, and AGM-ready documentation. We programme façade and common-area painting with rope or mast access where street scaffold is impractical.",
+    primaryServiceLinks: [links.bodyCorporate, links.rope, links.commercial],
   },
   {
     slug: "centurion",
     name: "Centurion",
     region: "central",
-    metaTitle: "Centurion Industrial Coatings & Damp Proofing",
+    metaTitle: "Centurion Painting Contractors | Industrial & Estate",
     metaDescription:
-      "Industrial coatings, rising damp, and structural repairs in Centurion. Highveld, Irene, and Rooihuiskraal with manufacturer-backed systems.",
+      "Industrial, warehouse, epoxy floor, and estate painting in Centurion — Highveld, Irene, and Rooihuiskraal with production-friendly phasing.",
     landmarks: ["Centurion Mall", "Highveld Techno Park", "Irene Link"],
     regionalNarrative:
-      "Centurion blends techno parks, estates, and older stock with mixed damp and industrial exposure. Programmes span HACCP floors in back-of-house zones, rising damp diagnostics, and corrosion control on plant assets.",
-    primaryServiceLinks: [defaultLinks.epoxy, defaultLinks.damp, defaultLinks.industrial],
+      "Centurion blends techno parks, estates, and light industrial stock. Maverick delivers factory and warehouse painting, epoxy floors, and residential exterior programmes sized for shutdown windows and HOA rules.",
+    primaryServiceLinks: [links.industrial, links.epoxy, links.exterior],
   },
   {
     slug: "pretoria-east",
     name: "Pretoria East",
     region: "central",
-    metaTitle: "Pretoria East Waterproofing & Painting Specialists",
+    metaTitle: "Pretoria East Painting Contractors | Estates & Homes",
     metaDescription:
-      "Water ingress, spalling, and estate painting in Pretoria East, Menlyn, Faerie Glen, and Woodhill with engineer-aligned remediation.",
+      "Estate, body corporate, roof, and exterior painting in Pretoria East — Menlyn, Faerie Glen, and Woodhill with owner-supervised crews.",
     landmarks: ["Menlyn Maine", "Woodhill Estate", "The Grove"],
     regionalNarrative:
-      "Pretoria East estates and office nodes face Highveld UV and storm loading on flat roofs and balconies. We combine membrane renewal, arris spalling repair, and exterior programmes with documented handover for HOAs and body corporates.",
-    primaryServiceLinks: [defaultLinks.waterproofing, defaultLinks.structural, defaultLinks.bodyCorporate],
+      "Pretoria East estates and office nodes take Highveld UV hard. We programme exterior walls, roofs, and sectional-title common areas with clear colour schedules and documented handover for HOAs and body corporates.",
+    primaryServiceLinks: [links.exterior, links.roof, links.bodyCorporate],
   },
   {
     slug: "benoni",
     name: "Benoni",
     region: "east-rand",
-    metaTitle: "Benoni Painting & Structural Repairs | East Rand",
+    metaTitle: "Benoni Painting Contractors | East Rand Homes & Estates",
     metaDescription:
-      "East Rand painting, waterproofing, and concrete repairs in Benoni, Farrarmere, Rynfield, Eastlands, with independent QA.",
+      "Interior, exterior, roof, and body corporate painting in Benoni, Farrarmere, Rynfield, and Eastlands with independent QA on agreed scopes.",
     landmarks: ["Farrarmere", "Rynfield", "Lakefield", "Northmead", "Eastlands"],
     regionalNarrative:
-      "Benoni mixes sectional-title blocks and light industrial edges on the East Rand. Maverick mobilises for balcony leaks, roof renewals, and parking grid spalling with programmes sized for trustee cash flow.",
-    primaryServiceLinks: [defaultLinks.bodyCorporate, defaultLinks.waterproofing, defaultLinks.structural],
+      "Benoni mixes sectional-title blocks and light industrial edges. Maverick mobilises for exterior renewals, roof painting, and common-area programmes sized for trustee budgets and occupied living.",
+    primaryServiceLinks: [links.bodyCorporate, links.exterior, links.roof],
   },
   {
     slug: "kempton-park",
@@ -87,51 +90,47 @@ export const serviceLocations: ServiceLocation[] = [
     region: "east-rand",
     metaTitle: "Kempton Park Industrial Painting | OR Tambo Corridor",
     metaDescription:
-      "Industrial painting, epoxy floors, and warehouse coatings near O.R. Tambo, Kempton Park, Allen Grove, and Glen Marais logistics nodes.",
+      "Warehouse painting, epoxy floors, and industrial coatings near O.R. Tambo — Kempton Park, Allen Grove, and Glen Marais logistics nodes.",
     landmarks: ["Allen Grove", "Aston Manor", "Birch Acres", "Glen Marais"],
     regionalNarrative:
-      "Kempton Park sits on Africa's air-freight corridor with dense warehousing and distribution. HEA airless spray, line marking, and rapid-cure resin floors support 24/7 logistics with minimal shutdown windows.",
-    primaryServiceLinks: [defaultLinks.industrial, defaultLinks.epoxy, { href: "/painting/warehouse-painting", label: "Warehouse painting" }],
+      "Kempton Park sits on the air-freight corridor with dense warehousing. HEA airless spray, epoxy floors, and line marking support 24/7 logistics with minimal shutdown windows.",
+    primaryServiceLinks: [links.warehouse, links.epoxy, links.industrial],
   },
   {
     slug: "boksburg",
     name: "Boksburg",
     region: "east-rand",
-    metaTitle: "Boksburg Industrial Coatings & Waterproofing | Maverick",
+    metaTitle: "Boksburg Industrial Painting Contractors | East Rand",
     metaDescription:
-      "East Rand industrial and commercial maintenance in Boksburg: corrosion control, warehouse painting, SANS line marking, and structural repairs.",
+      "Factory painting, warehouse coatings, epoxy floors, and SANS line marking for Boksburg manufacturing and logistics sites.",
     landmarks: ["East Rand Mall", "Boksburg North", "Jet Park adjacency"],
     regionalNarrative:
-      "Boksburg anchors heavy industry and logistics on the East Rand. Facility managers search for corrosion stacks, traffic-rated line marking, and roof or slab waterproofing that survives chemical exposure and forklift traffic, documented with independent QA where required.",
-    primaryServiceLinks: [defaultLinks.industrial, defaultLinks.epoxy, { href: "/painting/road-marking", label: "Line marking" }],
+      "Boksburg anchors heavy industry and logistics on the East Rand. Facility managers need corrosion-aware plant painting, traffic-rated floors, and yard marking documented with independent QA where required.",
+    primaryServiceLinks: [links.industrial, links.epoxy, links.roadMarking],
   },
   {
     slug: "germiston",
     name: "Germiston",
     region: "east-rand",
-    metaTitle: "Germiston Industrial Painting & Structural Repairs",
+    metaTitle: "Germiston Industrial Painting | Plant & Warehouse",
     metaDescription:
-      "Germiston plant painting, epoxy flooring, spalling repair, and waterproofing for manufacturing and logistics assets with OHS-aware phasing.",
+      "Plant painting, warehouse interiors, and epoxy flooring for Germiston manufacturing and logistics assets with OHS-aware phasing.",
     landmarks: ["Victoria Lake", "Golden Grove", "Industria"],
     regionalNarrative:
-      "Germiston's manufacturing heritage means corrosion, production shutdown windows, and live-plant safety files dominate procurement. Maverick sequences hot-work controls, coating QA, and structural touch-ups without treating industrial assets like residential repaint work.",
-    primaryServiceLinks: [defaultLinks.industrial, defaultLinks.structural, defaultLinks.epoxy],
+      "Germiston's manufacturing stock needs production-friendly shutdowns and live-plant safety files. Maverick sequences industrial painting and floor coatings without treating plants like residential repaints.",
+    primaryServiceLinks: [links.industrial, links.epoxy, links.warehouse],
   },
   {
     slug: "isando",
     name: "Isando",
     region: "east-rand",
-    metaTitle: "Isando Industrial Flooring & Rope Access | Logistics Hub",
+    metaTitle: "Isando Warehouse Painting & Epoxy Floors | Logistics",
     metaDescription:
-      "HACCP floors, warehouse painting, and rope access for Isando logistics, cold storage, and aviation-adjacent facilities near O.R. Tambo.",
+      "Warehouse painting, epoxy floors, rope access, and line marking for Isando logistics and aviation-adjacent facilities near O.R. Tambo.",
     landmarks: ["Isando Industrial", "Jet Park", "Spartan"],
     regionalNarrative:
-      "Isando concentrates cold storage, MRO, and distribution facilities needing hygienic PU-cement floors, rapid MMA line marking, and façade access without long scaffold programmes. We speak R638/HACCP context and operational continuity, not generic painting quotes.",
-    primaryServiceLinks: [
-      { href: "/specialized-coatings/hygienic-food-grade", label: "Hygienic flooring" },
-      defaultLinks.epoxy,
-      defaultLinks.rope,
-    ],
+      "Isando concentrates distribution and cold-chain facilities that need fast-cure floors, high-reflectance interiors, and façade access without long scaffold programmes.",
+    primaryServiceLinks: [links.warehouse, links.epoxy, links.rope],
   },
   {
     slug: "alberton",
@@ -139,51 +138,47 @@ export const serviceLocations: ServiceLocation[] = [
     region: "south-rand",
     metaTitle: "Alberton Body Corporate & Estate Painting",
     metaDescription:
-      "South Rand sectional-title and estate maintenance in Alberton, Meyersdal, Brackenhurst, with STSMA-aware scopes and independent QA.",
+      "Sectional-title and estate painting in Alberton, Meyersdal, and Brackenhurst with STSMA-aware scopes and independent QA.",
     landmarks: ["Meyersdal Eco Estate", "Brackenhurst", "Randhart"],
     regionalNarrative:
-      "Alberton and Meyersdal estates require HOA-compliant palettes, security inductions, and balcony or roof programmes that respect sectional-title boundaries. Maverick supplies trustee documentation and manufacturer-backed warranties trustees can file.",
-    primaryServiceLinks: [defaultLinks.bodyCorporate, defaultLinks.waterproofing, { href: "/solutions/for-body-corporates", label: "Body corporate solutions" }],
+      "Alberton and Meyersdal estates need HOA-compliant palettes, security inductions, and exterior programmes that respect sectional-title boundaries. Maverick supplies trustee documentation and manufacturer-backed warranties.",
+    primaryServiceLinks: [links.bodyCorporate, links.exterior, links.stucco],
   },
   {
     slug: "glenvista",
     name: "Glenvista",
     region: "south-rand",
-    metaTitle: "Glenvista Painting & Waterproofing Contractors",
+    metaTitle: "Glenvista Painting Contractors | Homes & Estates",
     metaDescription:
-      "South Rand residential and sectional-title painting in Glenvista: roof, balcony, and exterior programmes with rising damp diagnostics.",
+      "Interior, exterior, and roof painting for Glenvista homes and sectional-title schemes across the South Rand.",
     landmarks: ["Glenvista", "Meyersdal", "Verwoerdpark"],
     regionalNarrative:
-      "Glenvista and adjacent South Rand suburbs combine established sectional-title stock with premium freehold homes. Leaking balconies, tile roofs, and north-facing UV degradation are common triggers for combined waterproofing and painting scopes.",
-    primaryServiceLinks: [
-      defaultLinks.bodyCorporate,
-      { href: "/waterproofing/leaking-balconies", label: "Leaking balconies" },
-      { href: "/painting/roof-painting", label: "Roof painting" },
-    ],
+      "Glenvista combines established sectional-title stock with premium freehold homes. Exterior renewals, roof coatings, and interior programmes are scoped for occupied living and Highveld UV.",
+    primaryServiceLinks: [links.exterior, links.roof, links.interior],
   },
   {
     slug: "roodepoort",
     name: "Roodepoort",
     region: "west-rand",
-    metaTitle: "Roodepoort Damp Proofing & Waterproofing | West Rand",
+    metaTitle: "Roodepoort Painting Contractors | West Rand Homes",
     metaDescription:
-      "Rising damp, basement tanking, and structural repairs in Roodepoort, West Rand mining legacy hydrology and dolomite-aware solutions.",
+      "Interior, exterior, roof, and body corporate painting in Roodepoort — Clearwater, Florida, and Constantia Kloof.",
     landmarks: ["Clearwater", "Florida", "Constantia Kloof"],
     regionalNarrative:
-      "Roodepoort properties often battle capillary moisture, lateral ingress, and subsidence-related cracking linked to West Rand geology. Maverick diagnoses before injection or tanking, avoiding cosmetic seals on hydrostatic problems.",
-    primaryServiceLinks: [defaultLinks.damp, defaultLinks.tanking, defaultLinks.structural],
+      "Roodepoort homes and sectional-title schemes need durable exterior systems and clean interior finishes. Maverick programmes West Rand painting with clear quotes and owner-supervised crews.",
+    primaryServiceLinks: [links.exterior, links.interior, links.roof],
   },
   {
     slug: "krugersdorp",
     name: "Krugersdorp",
     region: "west-rand",
-    metaTitle: "Krugersdorp Basement Tanking & Structural Repairs",
+    metaTitle: "Krugersdorp Painting Contractors | West Rand",
     metaDescription:
-      "West Rand basement waterproofing, negative-side tanking, and concrete spalling repair in Krugersdorp with engineer-aligned specifications.",
+      "Residential, commercial, and industrial painting in Krugersdorp with exterior renewals, interiors, and warehouse coatings.",
     landmarks: ["Krugersdorp North", "Monument", "Amberfield"],
     regionalNarrative:
-      "Krugersdorp's mining legacy elevates groundwater and AMD-related hydrology risks for basements and retaining structures. Programmes emphasise active leak control, crystalline or cementitious tanking, and structural remediation before finishes.",
-    primaryServiceLinks: [defaultLinks.tanking, defaultLinks.damp, defaultLinks.structural],
+      "Krugersdorp mixes residential stock with commercial and light industrial assets. We deliver exterior and interior painting plus plant coatings with practical phasing for occupied sites.",
+    primaryServiceLinks: [links.exterior, links.commercial, links.industrial],
   },
   {
     slug: "johannesburg-north",
@@ -191,15 +186,11 @@ export const serviceLocations: ServiceLocation[] = [
     region: "central",
     metaTitle: "Johannesburg North Painting Contractors",
     metaDescription:
-      "Painting and waterproofing in Johannesburg North, Melville, Rosebank, Parktown, with heritage-sensitive and commercial scopes.",
+      "Interior and exterior painting in Johannesburg North — Melville, Rosebank, Parktown, and Parkhurst — with low-VOC occupied programmes.",
     landmarks: ["Melville", "Rosebank", "Parktown", "Parkhurst"],
     regionalNarrative:
-      "Johannesburg North mixes heritage homes, boutique commercial, and older masonry stock. Rising damp, roof renewals, and interior low-VOC programmes are scoped after moisture profiling, not one-size-fits-all quotes.",
-    primaryServiceLinks: [
-      { href: "/painting/interior-painting", label: "Interior painting" },
-      defaultLinks.damp,
-      defaultLinks.waterproofing,
-    ],
+      "Johannesburg North mixes heritage homes, boutique commercial, and older masonry stock. Low-VOC interiors, careful exterior prep, and roof renewals are scoped after a proper site assessment.",
+    primaryServiceLinks: [links.interior, links.exterior, links.roof],
   },
   {
     slug: "serengeti-estate",
@@ -207,15 +198,11 @@ export const serviceLocations: ServiceLocation[] = [
     region: "east-rand",
     metaTitle: "Serengeti Estate Painters | HOA Compliant",
     metaDescription:
-      "HOA-compliant painting and coatings for Serengeti Estate with mock-ups, low-VOC options, and security-aware access planning.",
+      "HOA-compliant painting and stucco finishes for Serengeti Estate with mock-ups, low-VOC options, and security-aware access.",
     landmarks: ["Serengeti Golf Course", "Wildlife Reserve"],
     regionalNarrative:
       "Serengeti Estate requires approved finishes, escorted access, and noise curfews. Maverick runs mock-up panels and phased elevations so HOA boards lock texture and colour before full façades proceed.",
-    primaryServiceLinks: [
-      { href: "/specialized-coatings/marmoran-wall-systems", label: "Marmoran wall systems" },
-      { href: "/painting/stucco-wall-coatings", label: "Stucco & wall coatings" },
-      defaultLinks.bodyCorporate,
-    ],
+    primaryServiceLinks: [links.stucco, links.bodyCorporate, links.exterior],
   },
   {
     slug: "ebotse-estate",
@@ -223,15 +210,11 @@ export const serviceLocations: ServiceLocation[] = [
     region: "east-rand",
     metaTitle: "Ebotse Estate Painting Contractors",
     metaDescription:
-      "Premium estate painting and waterproofing at Ebotse Golf Estate with security protocols and manufacturer-backed exterior systems.",
+      "Premium estate painting at Ebotse Golf Estate — exteriors, stucco, and body corporate programmes with security protocols.",
     landmarks: ["Ebotse Golf Course", "Luxury Estates"],
     regionalNarrative:
-      "Ebotse and similar lifestyle estates need discreet programmes, estate inductions, and long-life exterior stacks that handle Highveld UV. Waterproofing at roof and balcony interfaces is sequenced before decorative coats.",
-    primaryServiceLinks: [
-      defaultLinks.bodyCorporate,
-      defaultLinks.waterproofing,
-      { href: "/painting/stucco-wall-coatings", label: "Stucco coatings" },
-    ],
+      "Ebotse and similar lifestyle estates need discreet programmes, estate inductions, and long-life exterior systems that handle Highveld UV. Finishes are locked with mock-ups before full elevations.",
+    primaryServiceLinks: [links.bodyCorporate, links.stucco, links.exterior],
   },
   {
     slug: "meyersdal-estate",
@@ -239,15 +222,11 @@ export const serviceLocations: ServiceLocation[] = [
     region: "south-rand",
     metaTitle: "Meyersdal Estate Painters | Low-VOC Coatings",
     metaDescription:
-      "Eco-estate painting at Meyersdal with low-VOC systems, HOA compliance, and integration with Alberton sectional-title maintenance corridors.",
+      "Eco-estate painting at Meyersdal with low-VOC systems, stucco finishes, HOA compliance, and body corporate programmes.",
     landmarks: ["Meyersdal Eco Estate", "Nature Reserve"],
     regionalNarrative:
-      "Meyersdal Eco Estate emphasises environmental standards and architectural control. Low-VOC, breathable, and premium textured systems are specified with estate-approved suppliers and documented QA on larger communal scopes.",
-    primaryServiceLinks: [
-      { href: "/painting/stucco-wall-coatings", label: "Stucco & wall coatings" },
-      defaultLinks.bodyCorporate,
-      defaultLinks.waterproofing,
-    ],
+      "Meyersdal Eco Estate emphasises environmental standards and architectural control. Low-VOC and premium textured systems are specified with estate-approved suppliers and documented QA on larger communal scopes.",
+    primaryServiceLinks: [links.stucco, links.bodyCorporate, links.interior],
   },
 ];
 

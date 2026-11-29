@@ -77,7 +77,7 @@ export const HOME_HUB_PILLARS: {
     num: "03",
     title: "Industrial & commercial painting",
     description:
-      "Factory, warehouse, high-volume airless, and yard line-marking programmes for operational sites.",
+      "Factory, warehouse, epoxy floors, high-volume airless, and yard line-marking programmes for operational sites.",
     href: "/painting/industrial",
     image: "/images/painting-industrial-coatings.jpg",
     tags: SERVICE_OVERVIEW_TAGS.industrial,
@@ -134,6 +134,13 @@ export const HOME_FEATURED_SERVICES: HomeFeaturedService[] = [
     description: "Industrial interior coatings and production-friendly logistics phasing.",
     href: "/painting/warehouse-painting",
     image: "/images/painting-industrial-preparation.jpg",
+    category: "Industrial",
+  },
+  {
+    title: "Epoxy flooring",
+    description: "Heavy-duty epoxy and polyurethane floors for warehouses and factories.",
+    href: "/painting/epoxy-floors",
+    image: "/images/coatings-industrial-epoxy-completed-floor.jpg",
     category: "Industrial",
   },
   {

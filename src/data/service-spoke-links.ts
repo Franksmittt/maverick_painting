@@ -19,6 +19,7 @@ export const SERVICE_OVERVIEW_TAGS: Record<
   industrial: [
     { label: "Industrial & Factory Painting", href: "/painting/industrial" },
     { label: "Warehouse Painting", href: "/painting/warehouse-painting" },
+    { label: "Epoxy Flooring", href: "/painting/epoxy-floors" },
     { label: "High-Volume Airless Spray", href: "/painting/high-volume-commercial-painting" },
     { label: "Road & Yard Line Marking", href: "/painting/road-marking" },
   ],

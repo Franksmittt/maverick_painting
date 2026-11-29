@@ -19,6 +19,7 @@ const WALL_CLADDING_PATHS = new Set(["/specialized-coatings/wall-cladding"]);
 
 const INDUSTRIAL_EPOXY_FLOORING_PATHS = new Set([
   "/specialized-coatings/industrial-epoxy-flooring",
+  "/painting/epoxy-floors",
 ]);
 
 const CEMCRETE_FLOORS_PATHS = new Set(["/specialized-coatings/cemcrete-floors"]);

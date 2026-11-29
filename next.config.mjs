@@ -60,6 +60,47 @@ const nextConfig = {
                 destination: "/painting/industrial",
                 permanent: true,
             },
+            // Epoxy restored under /painting/epoxy-floors (must precede specialized-coatings catch-all)
+            {
+                source: "/epoxy-flooring",
+                destination: "/painting/epoxy-floors",
+                permanent: true,
+            },
+            {
+                source: "/specialized-coatings/industrial-epoxy-flooring",
+                destination: "/painting/epoxy-floors",
+                permanent: true,
+            },
+            {
+                source: "/locations/midrand/industrial-epoxy",
+                destination: "/locations/midrand/epoxy-floors",
+                permanent: true,
+            },
+            {
+                source: "/locations/isando/industrial-epoxy",
+                destination: "/locations/isando/epoxy-floors",
+                permanent: true,
+            },
+            {
+                source: "/locations/boksburg/industrial-epoxy",
+                destination: "/locations/boksburg/epoxy-floors",
+                permanent: true,
+            },
+            {
+                source: "/locations/kempton-park/industrial-epoxy",
+                destination: "/locations/kempton-park/epoxy-floors",
+                permanent: true,
+            },
+            {
+                source: "/locations/centurion/industrial-epoxy",
+                destination: "/locations/centurion/epoxy-floors",
+                permanent: true,
+            },
+            {
+                source: "/locations/germiston/industrial-epoxy",
+                destination: "/locations/germiston/epoxy-floors",
+                permanent: true,
+            },
             // Retired non-painting hubs and spokes → painting focus
             ...toPaintingServices([
                 "/structural-repairs",
@@ -82,19 +123,14 @@ const nextConfig = {
                 "/leaking-balconies",
                 "/concrete-spalling",
                 "/rising-damp",
-                "/epoxy-flooring",
                 // Retired location×service combos that were non-painting
                 "/locations/sandton/leaking-balconies",
-                "/locations/midrand/industrial-epoxy",
                 "/locations/centurion/hygienic-food-grade",
                 "/locations/centurion/rising-damp",
                 "/locations/pretoria-east/leaking-balconies",
                 "/locations/pretoria-east/flat-roofs",
                 "/locations/isando/hygienic-food-grade",
-                "/locations/isando/industrial-epoxy",
-                "/locations/boksburg/industrial-epoxy",
                 "/locations/germiston/concrete-spalling",
-                "/locations/kempton-park/industrial-epoxy",
                 "/locations/alberton/leaking-balconies",
                 "/locations/glenvista/leaking-balconies",
                 "/locations/roodepoort/basement-tanking",

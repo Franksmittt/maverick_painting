@@ -14,7 +14,7 @@ const servicesFaq = [
   {
     question: "What painting services does Maverick offer?",
     answer:
-      "We deliver interior and exterior painting, roof painting, body corporate renewals, industrial and warehouse programmes, parking garage coatings, stucco systems, road marking, high-volume airless spray, and rope access façade painting.",
+      "We deliver interior and exterior painting, roof painting, body corporate renewals, industrial and warehouse programmes, epoxy flooring, parking garage coatings, stucco systems, road marking, high-volume airless spray, and rope access façade painting.",
   },
   {
     question: "Do you handle residential and commercial painting in one contract?",

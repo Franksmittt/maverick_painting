@@ -83,7 +83,7 @@ export const REVIEW_SERVICE_CATEGORIES: ReviewCategory[] = [
       {
         id: "industrial-epoxy-flooring",
         name: "Epoxy Floors & PU Flooring",
-        path: "/specialized-coatings/industrial-epoxy-flooring",
+        path: "/painting/epoxy-floors",
       },
       {
         id: "cemcrete-floors",

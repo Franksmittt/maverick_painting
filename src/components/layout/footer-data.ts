@@ -41,6 +41,7 @@ export const FOOTER_SERVICE_LINKS = [
   { href: "/painting/body-corporate", label: "Body corporate painting" },
   { href: "/painting/industrial", label: "Industrial painting" },
   { href: "/painting/warehouse-painting", label: "Warehouse painting" },
+  { href: "/painting/epoxy-floors", label: "Epoxy flooring" },
   { href: "/access-solutions/rope-access-painting", label: "Rope access" },
 ] as const;
 
