@@ -114,7 +114,15 @@ const config = {
         "infinite-scroll": {
             from: { transform: "translateX(0)" },
             to: { transform: "translateX(-50%)" }, 
-        }
+        },
+        "hero-ken": {
+          "0%": { transform: "scale(1.05)" },
+          "100%": { transform: "scale(1.12)" },
+        },
+        "hero-rise": {
+          "0%": { opacity: "0", transform: "translateY(18px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
       }, 
       
       // --- Custom Animation Properties Definition ---
@@ -124,7 +132,9 @@ const config = {
         "shake": 
  "shake-logo 1.5s ease-in-out 3", 
         "roller-wiggle-slow": "roller-wiggle-interval 5s ease-in-out infinite",
-        "infinite-scroll": "infinite-scroll 25s linear infinite", 
+        "infinite-scroll": "infinite-scroll 25s linear infinite",
+        "hero-ken": "hero-ken 18s ease-out forwards",
+        "hero-rise": "hero-rise 0.7s ease-out both",
       }, 
     },
   },

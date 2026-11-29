@@ -2,13 +2,10 @@
 
 export type NavItem = { name: string; href: string };
 
+/** Keep header to conversion paths only — Blog, About, Locations live in the footer. */
 export const PRIMARY_NAV: NavItem[] = [
-  { name: "Home", href: "/" },
   { name: "Services", href: "/services" },
-  { name: "Locations", href: "/locations" },
   { name: "Projects", href: "/projects" },
-  { name: "Blog", href: "/blog" },
-  { name: "About", href: "/about-us" },
   { name: "Contact", href: "/contact" },
 ];
 

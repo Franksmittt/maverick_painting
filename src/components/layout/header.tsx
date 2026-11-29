@@ -4,12 +4,11 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Facebook, Phone } from "lucide-react";
+import { Phone } from "lucide-react";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { MaverickWordmark } from "@/components/brand/maverick-wordmark";
 import { PRIMARY_NAV } from "@/data/site-navigation";
 import { nap } from "@/lib/nap";
-import { siteConfig } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -20,7 +19,7 @@ export function Header() {
       id="header-nav"
       className={cn(
         "fixed top-0 left-0 w-full z-50 transition-all duration-300",
-        "bg-footer-dark",
+        "bg-footer-dark/95 backdrop-blur-sm",
         "shadow-md shadow-black/25",
       )}
     >
@@ -47,58 +46,40 @@ export function Header() {
             <MaverickWordmark className="sm:hidden" showPainters={false} />
           </div>
 
-          <nav className="hidden md:flex flex-grow justify-center px-4 space-x-4">
+          <nav className="hidden md:flex flex-grow justify-center px-4 gap-1">
             {navItems.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-white hover:text-secondary transition duration-300 font-medium py-2 px-3 rounded-lg"
+                className="text-white/90 hover:text-secondary transition duration-300 font-medium py-2 px-4 rounded-lg"
               >
                 {item.name}
               </Link>
             ))}
           </nav>
 
-          <div className="hidden md:flex space-x-4 items-center flex-shrink-0 lg:space-x-6">
+          <div className="hidden md:flex items-center gap-3 flex-shrink-0">
             <Link
               href={nap.phone.tel}
-              className="flex items-center text-white/90 transition duration-300 hover:text-secondary space-x-2"
+              aria-label={`Call ${nap.contactName} on ${nap.phone.display}`}
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/40 text-white transition hover:border-secondary hover:text-secondary"
             >
-              <div className="p-2 border border-white/50 rounded-full">
-                <Phone className="w-5 h-5" />
-              </div>
-              <div className="text-left">
-                <span className="text-xs font-light block text-white/70">{nap.contactName}</span>
-                <span className="text-base font-semibold block whitespace-nowrap text-white">
-                  {nap.phone.display}
-                </span>
-              </div>
+              <Phone className="h-5 w-5" aria-hidden />
             </Link>
-
-            <a
-              href={siteConfig.social.facebook}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Maverick Painters on Facebook"
-              className="inline-flex items-center gap-2 rounded-lg border border-secondary/40 px-3 py-2 text-sm font-semibold text-secondary transition hover:border-secondary hover:bg-secondary/10"
-            >
-              <Facebook className="h-4 w-4" aria-hidden />
-              <span className="hidden lg:inline">Facebook</span>
-            </a>
 
             <Button
               asChild
-              className="bg-whatsapp-green hover:bg-[#25C356] text-primary font-bold text-lg py-3 px-6 rounded-lg shadow-xl transition duration-300 transform hover:scale-105 whitespace-nowrap"
+              className="bg-whatsapp-green hover:bg-[#25C356] text-primary font-bold py-3 px-5 rounded-lg shadow-xl transition duration-300 whitespace-nowrap"
             >
               <a
-                href="https://wa.me/27826277082"
+                href={nap.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center space-x-2"
+                className="flex items-center gap-2"
               >
                 <Image
                   src="/images/WhatsApp.svg.webp"
-                  alt="WhatsApp Icon"
+                  alt=""
                   className="w-5 h-5"
                   width={20}
                   height={20}
