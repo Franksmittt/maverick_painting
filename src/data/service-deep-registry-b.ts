@@ -27,7 +27,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Epoxy Flooring Gauteng | Industrial & Warehouse Floors",
       description:
-        "Heavy-duty epoxy and polyurethane floor screeds for warehouses, logistics hubs, and manufacturing: CSP profiling, moisture mitigation, chemical resistance, line marking, and manufacturer-backed QA.",
+        "Epoxy and polyurethane floors for Gauteng warehouses and factories — CSP prep, chemical resistance, slip ratings, and documented film build.",
       path: "/painting/epoxy-floors",
     },
     h1: "Industrial epoxy & polyurethane flooring systems",
@@ -787,7 +787,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Body Corporate Painting Contractors | Johannesburg & Pretoria",
       description:
-        "Sectional-title exterior painting, waterproofing coordination, STSMA-aligned maintenance documentation, rope access options, and independent QA for Gauteng complexes and estates.",
+        "Sectional-title exterior painting, STSMA-aligned maintenance docs, rope access options, and independent QA for Gauteng complexes and estates.",
       path: "/painting/body-corporate",
     },
     h1: "Body corporate & sectional-title painting contractors",
@@ -801,12 +801,12 @@ export const serviceDeepRegistryB: Pick<
     ],
     schemaServiceName: "Body corporate and sectional title painting",
     schemaServiceDescription:
-      "Large-scale sectional-title exterior painting and maintenance programmes with rope access, waterproofing coordination, and QA documentation in Gauteng.",
+      "Large-scale sectional-title exterior painting and maintenance programmes with rope access and QA documentation in Gauteng.",
     sections: [
       {
         title: "STSMA, reserve funds, and maintenance realism",
         paragraphs: [
-          "PMR 22 expects ten-year maintenance thinking funded from reserves. Our scopes describe painting and waterproofing cycles in plain language so trustees map cash flow without surprise special levies after the first storms.",
+          "PMR 22 expects ten-year maintenance thinking funded from reserves. Our scopes describe exterior painting cycles in plain language so trustees map cash flow without surprise special levies after the first storms.",
         ],
       },
       {
@@ -837,7 +837,7 @@ export const serviceDeepRegistryB: Pick<
       {
         title: "Centurion townhouse estate",
         summary:
-          "Spalling repairs at balcony edges were completed before topcoats to stop repeat paint failures.",
+          "Substrate prep at balcony edges was completed before topcoats to stop repeat paint failures.",
       },
       {
         title: "Pretoria east legacy complex",
@@ -877,9 +877,9 @@ export const serviceDeepRegistryB: Pick<
           "Appointments, baseline risk assessments, fall plans where work at height occurs, and COIDA-related documentation as applicable to the appointed contractor model.",
       },
       {
-        question: "Do you waterproof roofs during painting projects?",
+        question: "Do you paint roofs during sectional-title programmes?",
         answer:
-          "Yes when scopes combine; Maverick sequences membranes before final aesthetic coats unless engineering dictates otherwise.",
+          "Yes when scopes combine; Maverick sequences roof coating prep before final aesthetic coats unless engineering dictates otherwise.",
       },
       {
         question: "Can tenants remain in occupation?",
@@ -894,13 +894,13 @@ export const serviceDeepRegistryB: Pick<
       {
         question: "What does body corporate exterior painting cost per m² in Gauteng?",
         answer:
-          "Indicative exterior repaint rates often fall between roughly R60 and R120 per m² for standard acrylic systems on sound substrates, rising with rope access, structural repairs, waterproofing, and premium coatings. Maverick quotes after measured surveys and risk registers, not generic m² bait pricing.",
+          "Indicative exterior repaint rates often fall between roughly R60 and R120 per m² for standard acrylic systems on sound substrates, rising with rope access, substrate prep, and premium coatings. Maverick quotes after measured surveys and risk registers, not generic m² bait pricing.",
       },
     ],
     relatedServices: [
-      { href: "/waterproofing/leaking-balconies", label: "Leaking balcony waterproofing" },
+      { href: "/painting/external-walls", label: "External wall painting" },
       { href: "/access-solutions/rope-access-painting", label: "Rope access painting" },
-      { href: "/structural-repairs/concrete-spalling", label: "Concrete spalling repair" },
+      { href: "/painting/roof-painting", label: "Roof painting" },
       { href: "/solutions/for-body-corporates", label: "Body corporate solutions hub" },
     ],
   },
@@ -909,7 +909,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Industrial & Factory Painting Contractors | Gauteng",
       description:
-        "Production-aware factory and plant painting: interior linings, production halls, MEWP programmes, colour-coded safety demarcation, and shutdown phasing across East Rand logistics and West Rand manufacturing nodes.",
+        "Factory and plant painting across Gauteng — production halls, MEWP access, safety demarcation, and shutdown phasing with independent QA.",
       path: "/painting/industrial",
     },
     h1: "Industrial & factory painting programmes",
@@ -940,7 +940,7 @@ export const serviceDeepRegistryB: Pick<
       {
         title: "When to pair with corrosion control",
         paragraphs: [
-          "Exposed structural steel, silos, and chemical pipe racks often need dedicated corrosion stacks on our specialized coatings spoke. Maverick keeps single-point accountability by sequencing factory interiors and external steel scopes under one programme manager.",
+          "Exposed structural steel, silos, and chemical pipe racks often need dedicated corrosion-protection coating stacks. Maverick keeps single-point accountability by sequencing factory interiors and external steel scopes under one programme manager.",
         ],
       },
       {
@@ -1020,7 +1020,7 @@ export const serviceDeepRegistryB: Pick<
       },
     ],
     relatedServices: [
-      { href: "/specialized-coatings/industrial-corrosion-control", label: "Industrial corrosion control" },
+      { href: "/painting/external-walls", label: "External wall painting" },
       { href: "/painting/epoxy-floors", label: "Industrial resin flooring" },
       { href: "/painting/warehouse-painting", label: "Warehouse painting" },
       { href: "/blog/industrial/zinc-primer-corrosion-control", label: "Corrosion technical guide" },
@@ -1032,13 +1032,13 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Roof Painting & Tile Restoration Contractors Gauteng | Maverick",
       description:
-        "Heat-reflective roof coatings, tile restoration, IBR metal roof systems, and airless spray programmes for sectional-title and commercial assets in Johannesburg & Pretoria.",
+        "Gauteng roof painting: heat-reflective coatings, tile restoration, IBR metal systems, prep, rust treatment, and membrane-compatible stacks.",
       path: "/painting/roof-painting",
     },
     h1: "Roof painting & tile restoration",
     eyebrow: "Commercial painting",
     heroLead:
-      "Roof coatings are waterproofing and energy decisions, not colour decisions. Maverick specifies heat-reflective and weatherproof systems compatible with underlying membranes, with preparation, rust treatment, and film-build discipline suited to Gauteng UV and storm cycles.",
+      "Roof coatings are durability and energy decisions, not colour decisions. Maverick specifies heat-reflective and weather-resistant systems compatible with underlying membranes, with preparation, rust treatment, and film-build discipline suited to Gauteng UV and storm cycles.",
     breadcrumbs: [
       { label: "Services", href: "/services" },
       { label: "Painting services", href: "/painting-services" },
@@ -1057,7 +1057,7 @@ export const serviceDeepRegistryB: Pick<
       {
         title: "Heat-reflective coatings",
         paragraphs: [
-          "Reflective stacks reduce heat pick-up on top-floor units when products match tile or membrane compatibility. We confirm primer and topcoat stacks with datasheets so reflective paint does not fight existing waterproofing.",
+          "Reflective stacks reduce heat pick-up on top-floor units when products match tile or membrane compatibility. We confirm primer and topcoat stacks with datasheets so reflective paint remains compatible with existing membrane interfaces.",
         ],
       },
       {
@@ -1067,9 +1067,9 @@ export const serviceDeepRegistryB: Pick<
         ],
       },
       {
-        title: "Membrane protection & warranty interfaces",
+        title: "Membrane-compatible coatings & warranty interfaces",
         paragraphs: [
-          "Reflective or trafficable protection courses extend membrane life after waterproofing renewals. We sequence cure, cleanliness, and manufacturer approvals so the painter does not void the membrane warranty on day one.",
+          "Reflective or trafficable protection courses can extend membrane UV life when engineers specify compatible topcoats. We sequence cure, cleanliness, and manufacturer approvals so coatings do not void existing membrane warranties.",
         ],
       },
     ],
@@ -1085,16 +1085,16 @@ export const serviceDeepRegistryB: Pick<
           "Rust conversion and multicoat stack applied during a planned maintenance shutdown.",
       },
       {
-        title: "Post-waterproofing protection course",
+        title: "Membrane-compatible reflective topcoat",
         summary:
-          "Reflective coating applied after membrane cure to extend UV life on a flat concrete roof.",
+          "Reflective coating applied after substrate prep and cure to extend UV life on a flat concrete roof.",
       },
     ],
     faqs: [
       {
-        question: "Can you paint over a waterproofed flat roof?",
+        question: "Can you paint over a membrane-treated flat roof?",
         answer:
-          "Often yes with compatible reflective systems; Maverick confirms manufacturer approval between trades.",
+          "Often yes with compatible reflective systems; Maverick confirms manufacturer approval before coating.",
       },
       {
         question: "Do you repair cracked tiles?",
@@ -1114,11 +1114,26 @@ export const serviceDeepRegistryB: Pick<
         question: "Is rope access used on roofs?",
         answer: "Where anchor certification and geometry allow, rope can reduce scaffold footprints.",
       },
+      {
+        question: "What roof types do you coat?",
+        answer:
+          "Concrete tiles, IBR/corrugated metal, and selected flat surfaces with engineer-approved stacks; incompatible substrates are flagged before mobilisation.",
+      },
+      {
+        question: "Do you treat rust on metal roofs?",
+        answer:
+          "Yes, rust conversion and zinc-rich primers precede topcoats when specifications require documented film build.",
+      },
+      {
+        question: "When should a roof not be painted?",
+        answer:
+          "Active leaks, widespread tile failure, or uncured repairs should be resolved before coating; we document hold points rather than mask defects.",
+      },
     ],
     relatedServices: [
-      { href: "/waterproofing/flat-concrete-roofs", label: "Flat concrete roof waterproofing" },
-      { href: "/access-solutions/rope-access-painting", label: "Rope access painting" },
       { href: "/painting/body-corporate", label: "Body corporate painting" },
+      { href: "/access-solutions/rope-access-painting", label: "Rope access painting" },
+      { href: "/painting/external-walls", label: "External wall painting" },
       { href: "/painting-services", label: "Painting services hub" },
     ],
   },
@@ -1127,7 +1142,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Stucco & Specialized Wall Coatings Gauteng | Maverick",
       description:
-        "Traditional and acrylic-modified stucco systems, elastomeric crack-defense coatings, and vapor-permeable masonry finishes for estates and commercial façades in Johannesburg & Pretoria.",
+        "Stucco and elastomeric wall coatings for Gauteng estates and commercial façades — mock-ups, breathable systems, and Highveld UV durability.",
       path: "/painting/stucco-wall-coatings",
     },
     h1: "Stucco & specialized wall coatings",
@@ -1164,7 +1179,7 @@ export const serviceDeepRegistryB: Pick<
       {
         title: "Moisture & movement remedial interfaces",
         paragraphs: [
-          "Rising damp, leaks, or dynamic cracks need remedial plans before texture. Waterproofing or structural notes feed the coating stack so finishes are not asked to hide defects they cannot bridge legally or practically.",
+          "Rising damp, leaks, or dynamic cracks need remedial plans before texture; Maverick coordinates prep sequencing with other trades so finishes are not asked to hide defects they cannot bridge.",
         ],
       },
     ],
@@ -1209,11 +1224,26 @@ export const serviceDeepRegistryB: Pick<
         question: "Interior stucco?",
         answer: "Yes, humidity and primer stacks differ from exterior; scopes are separated accordingly.",
       },
+      {
+        question: "How long do stucco finishes last?",
+        answer:
+          "Lifespan depends on substrate movement, moisture control, and maintenance; we document cleaning and re-coat guidance at handover.",
+      },
+      {
+        question: "Do you work on sectional-title estates?",
+        answer:
+          "Yes, with phasing, access strategy, and trustee-friendly QA records aligned to body corporate programmes.",
+      },
+      {
+        question: "Can stucco be applied over painted walls?",
+        answer:
+          "Sometimes after adhesion tests and specified primers; unsound paint or active moisture must be resolved first.",
+      },
     ],
     relatedServices: [
-      { href: "/specialized-coatings/marmoran-wall-systems", label: "Marmoran wall systems" },
+      { href: "/painting/external-walls", label: "External wall painting" },
       { href: "/painting/body-corporate", label: "Body corporate painting" },
-      { href: "/structural-repairs/expansion-joint-sealing", label: "Expansion joint sealing" },
+      { href: "/access-solutions/rope-access-painting", label: "Rope access painting" },
       { href: "/painting-services", label: "Painting services hub" },
     ],
   },
@@ -1222,7 +1252,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Rope Access Painting & High-Level Maintenance Gauteng | Maverick",
       description:
-        "IRATA-aligned rope access painting, waterproofing, and structural touch-ups for high-rise residential and commercial façades, with rescue plans, PPE discipline, and programme savings vs scaffold-only approaches.",
+        "IRATA rope access façade painting in Gauteng: rescue plans, PPE discipline, and programme savings versus scaffold-only high-rise programmes.",
       path: "/access-solutions/rope-access-painting",
     },
     h1: "Rope access painting & difficult-access maintenance",
@@ -1236,7 +1266,7 @@ export const serviceDeepRegistryB: Pick<
     ],
     schemaServiceName: "Rope access painting and high access maintenance",
     schemaServiceDescription:
-      "Industrial rope access façade painting, waterproofing detailing, and structural repairs for multi-storey buildings in Gauteng.",
+      "Industrial rope access façade painting and high-level coating application for multi-storey buildings in Gauteng.",
     sections: [
       {
         title: "When rope access wins commercially",
@@ -1251,9 +1281,9 @@ export const serviceDeepRegistryB: Pick<
         ],
       },
       {
-        title: "Coordination with waterproofing and spalling",
+        title: "Prep sequencing before topcoats",
         paragraphs: [
-          "Access gets crews to the work; it does not replace coating sequencing. Breakout, injection, membranes, and topcoats are ordered so cured films are not torn by a later trade rushing to demobilise access.",
+          "Access gets crews to the work; it does not replace coating discipline. Substrate prep, repairs, and topcoats are ordered so cured films are not torn by a later phase rushing to demobilise access.",
         ],
       },
       {
@@ -1270,9 +1300,9 @@ export const serviceDeepRegistryB: Pick<
           "Rope stages cleared the podium faster than scaffold would have allowed given crane lane constraints.",
       },
       {
-        title: "Façade leak chase",
+        title: "High-rise façade repaint",
         summary:
-          "Rope teams opened and resealed window perimeters after tracer investigations narrowed the failure plane.",
+          "Rope crews completed elevation coats with documented film build while podium zones used MEWP access.",
       },
       {
         title: "Hotel tower night shifts",
@@ -1334,8 +1364,8 @@ export const serviceDeepRegistryB: Pick<
     ],
     relatedServices: [
       { href: "/painting/body-corporate", label: "Body corporate painting" },
-      { href: "/structural-repairs/concrete-spalling", label: "Façade spalling repair" },
-      { href: "/waterproofing/leaking-balconies", label: "Balcony waterproofing" },
+      { href: "/painting/external-walls", label: "External wall painting" },
+      { href: "/painting/roof-painting", label: "Roof painting" },
       { href: "/access-solutions", label: "Access solutions overview" },
     ],
   },
@@ -1344,7 +1374,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Commercial & Healthcare Painting Contractors Gauteng | Maverick",
       description:
-        "Low-VOC and antimicrobial coating application for offices, hospitals, clinics, and retail in Gauteng. Silver-ion hygienic systems, HCAI-conscious specifications, phased occupied-building programmes, and independent QA documentation.",
+        "Low-VOC and antimicrobial painting for Gauteng offices, clinics, and retail — occupied-building phasing and compliance handover packs.",
       path: "/painting/commercial-painting",
     },
     h1: "Commercial & healthcare painting contractors",
@@ -1432,14 +1462,24 @@ export const serviceDeepRegistryB: Pick<
           "Containment, HEPA-assisted prep where specified, phased zones, and cure verification before reopening clinical areas, coordinated with facility managers, not improvised on site.",
       },
       {
-        question: "Do you coordinate with waterproofing or structural repairs?",
+        question: "Do you coordinate substrate prep before hygienic topcoats?",
         answer:
-          "Yes, moisture and spalling must be resolved before hygienic topcoats; we sequence trades under one programme narrative where scopes overlap.",
+          "Yes, active moisture or failed substrate must be resolved before hygienic topcoats; we sequence prep and painting under one programme narrative where scopes overlap.",
       },
       {
         question: "What guarantees apply?",
         answer:
           "Manufacturer coating warranties with defined maintenance; workmanship terms are contract-specific and documented without absolute forever promises.",
+      },
+      {
+        question: "Can you paint after hours in trading offices and retail?",
+        answer:
+          "Yes. Night and weekend programmes are common for occupied commercial assets; we agree odour controls, security access, and reopen criteria before the first shift.",
+      },
+      {
+        question: "Which Gauteng areas do you cover for commercial painting?",
+        answer:
+          "Sandton, Midrand, Centurion, Pretoria East, East Rand logistics nodes, and South Rand commercial stock, with mobilisation sized to access and security requirements.",
       },
     ],
     relatedServices: [
@@ -1453,7 +1493,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "High-Volume Commercial Airless Spray Painting Gauteng | Maverick",
       description:
-        "HEA airless spray painting for warehouses, logistics hubs, and large commercial façades in Gauteng. 4–10× faster coverage, 55% less overspray, deep substrate penetration, and independent QA film-build documentation.",
+        "HEA airless spray for Gauteng warehouses and large façades — faster coverage, less overspray, and documented film build.",
       path: "/painting/high-volume-commercial-painting",
     },
     h1: "High-volume commercial airless spray painting",
@@ -1548,6 +1588,16 @@ export const serviceDeepRegistryB: Pick<
         answer:
           "Often on suitable substrates after mock-up approval; high-build textured systems may require trowel or specialised application, assessed per specification.",
       },
+      {
+        question: "Do you paint live warehouses without full shutdown?",
+        answer:
+          "Yes, with phased bays, night shifts, and containment agreed with facility managers so loading operations continue where the programme allows.",
+      },
+      {
+        question: "How do you control overspray near parked vehicles and neighbours?",
+        answer:
+          "HEA tips, screening, wind holds, and exclusion zones are written into method statements; we stop spray when conditions breach agreed limits.",
+      },
     ],
     relatedServices: [
       { href: "/painting/body-corporate", label: "Body corporate painting" },
@@ -1560,7 +1610,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Interior Painting Contractors Gauteng | Dustless & Low-VOC",
       description:
-        "Professional interior painting with HEPA dustless prep, zero- and low-VOC acrylics, ceiling and joinery specialists, and kitchen cabinet respray for occupied Gauteng homes and commercial interiors.",
+        "Interior painting for Gauteng homes and offices — HEPA dustless prep, low-VOC acrylics, ceilings, joinery, and clean occupied-site handover.",
       path: "/painting/interior-painting",
     },
     h1: "Professional interior painting services",
@@ -1644,6 +1694,21 @@ export const serviceDeepRegistryB: Pick<
         answer:
           "Yes, see our commercial painting scope for occupied healthcare and office programmes with stricter containment requirements.",
       },
+      {
+        question: "Do you paint ceilings?",
+        answer:
+          "Yes, with substrate-specific primers and sanding so sheens read uniform under real light.",
+      },
+      {
+        question: "What sheen do you recommend indoors?",
+        answer:
+          "Depends on traffic and washability; we specify from room use rather than defaulting to one finish.",
+      },
+      {
+        question: "How do you control dust during prep?",
+        answer:
+          "HEPA-assisted sanding, taped protection, and daily clean-down keep occupied spaces livable while prep runs.",
+      },
     ],
     relatedServices: [
       { href: "/painting/commercial-painting", label: "Commercial painting" },
@@ -1656,7 +1721,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Internal Wall Painting & Finishes Gauteng | Maverick",
       description:
-        "Internal wall preparation, painting, skim repairs, feature finishes, low-VOC coatings, and clean occupied-building programmes for Gauteng homes, offices, retail, and estates.",
+        "Internal wall painting for Gauteng homes and offices — skim repairs, feature finishes, low-VOC coatings, and occupied-site programmes.",
       path: "/painting/internal-walls",
     },
     h1: "Internal wall preparation, painting, and feature finishes",
@@ -1740,12 +1805,27 @@ export const serviceDeepRegistryB: Pick<
         answer:
           "It depends on traffic, washability, light, and sensitivity to odour. We specify from those requirements rather than defaulting to one sheen.",
       },
+      {
+        question: "Do you paint retail and office corridors?",
+        answer:
+          "Yes, with after-hours or phased access windows and high-scrub coatings where traffic demands.",
+      },
+      {
+        question: "Can you match brand colours?",
+        answer:
+          "Yes via controlled sampling and batch records so accent walls stay consistent across a programme.",
+      },
+      {
+        question: "Do you remove old wallpaper or texture?",
+        answer:
+          "Where scoped, we strip or skim back to a sound substrate before primer and finish coats.",
+      },
     ],
     relatedServices: [
       { href: "/painting/interior-painting", label: "Interior painting" },
-      { href: "/specialized-coatings/cemcrete-floors", label: "Cemcrete floors" },
-      { href: "/specialized-coatings/wall-cladding", label: "Wall cladding" },
+      { href: "/painting/epoxy-floors", label: "Epoxy flooring" },
       { href: "/painting/commercial-painting", label: "Commercial painting" },
+      { href: "/painting-services", label: "Painting services hub" },
     ],
   },
 
@@ -1753,7 +1833,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "External Wall Painting & Coatings Gauteng | Maverick",
       description:
-        "External wall painting, crack preparation, elastomeric coatings, anti-carbonation finishes, boundary walls, and facade maintenance for Gauteng homes, estates, and commercial buildings.",
+        "External wall painting for Gauteng homes and estates — crack prep, elastomeric coatings, anti-carbonation finishes, and façade programmes.",
       path: "/painting/external-walls",
     },
     h1: "External wall painting and protective facade coatings",
@@ -1798,7 +1878,7 @@ export const serviceDeepRegistryB: Pick<
       {
         title: "Sectional-title facade repaint",
         summary:
-          "Crack repairs, waterproofing interfaces, and exterior coatings were sequenced before final colour handover.",
+          "Crack repairs and exterior coating prep were sequenced before final colour handover.",
       },
       {
         title: "Boundary wall renewal",
@@ -1823,9 +1903,9 @@ export const serviceDeepRegistryB: Pick<
           "Paint can bridge minor hairline movement only when the correct elastomeric system is specified. Structural or water-related cracks need repair first.",
       },
       {
-        question: "Do you waterproof walls before painting?",
+        question: "Do you prep walls before painting when moisture is present?",
         answer:
-          "Where water ingress is present, we diagnose and coordinate waterproofing or damp-proofing before final coatings.",
+          "Where water ingress is present, we diagnose and coordinate substrate prep with other trades before final coatings.",
       },
       {
         question: "How long do exterior wall coatings last?",
@@ -1837,12 +1917,27 @@ export const serviceDeepRegistryB: Pick<
         answer:
           "Yes. We plan scaffold, MEWP, or rope access depending on height, anchors, safety, and site disruption.",
       },
+      {
+        question: "What is anti-carbonation paint?",
+        answer:
+          "Coatings that resist CO₂ ingress to protect concrete reinforcing; specified where engineers or exposure demand it.",
+      },
+      {
+        question: "Do you paint boundary walls?",
+        answer:
+          "Yes, with attention to caps, soil contact, and irrigation splash that cause faster failure at the base.",
+      },
+      {
+        question: "Can you refresh estate entrances only?",
+        answer:
+          "Often yes via phased scopes that prioritise street-facing elevations before secondary faces.",
+      },
     ],
     relatedServices: [
       { href: "/painting/body-corporate", label: "Body corporate painting" },
-      { href: "/specialized-coatings/cemcrete-external-walls", label: "Cemcrete external walls" },
-      { href: "/specialized-coatings/wall-cladding", label: "Wall cladding" },
+      { href: "/painting/stucco-wall-coatings", label: "Stucco & wall coatings" },
       { href: "/access-solutions/rope-access-painting", label: "Rope access painting" },
+      { href: "/painting-services", label: "Painting services hub" },
     ],
   },
 
@@ -1850,7 +1945,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Warehouse Painting & Floor Coating Contractors Gauteng | Maverick",
       description:
-        "Warehouse interior and exterior painting for Gauteng logistics assets: tilt-up panels, blockwork, corrugated cladding, light-reflective coatings, DTM systems, HEA airless spray, and coordinated resin floor programmes.",
+        "Warehouse painting for Gauteng logistics sites — tilt-up, cladding, light-reflective interiors, HEA airless spray, and coordinated floors.",
       path: "/painting/warehouse-painting",
     },
     h1: "Warehouse painting & industrial interior coatings",
@@ -1912,7 +2007,7 @@ export const serviceDeepRegistryB: Pick<
       {
         question: "Do you install epoxy floors?",
         answer:
-          "Yes via our specialized coatings team or coordinated install with shared QA documentation.",
+          "Yes via our epoxy flooring scope or a coordinated install with shared QA documentation.",
       },
       {
         question: "Can forklifts run immediately after painting?",
@@ -1934,6 +2029,21 @@ export const serviceDeepRegistryB: Pick<
         answer:
           "Gauteng logistics and industrial corridors with mobilisation to adjacent provinces on major tenders.",
       },
+      {
+        question: "Do you paint exterior warehouse cladding?",
+        answer:
+          "Yes, including corrugated IBR with rust treatment and UV-stable topcoats sequenced to yard access plans.",
+      },
+      {
+        question: "Can painting run alongside live receiving?",
+        answer:
+          "Often via night/weekend shifts and lane rotation; full closure is scoped only where safety demands it.",
+      },
+      {
+        question: "Do you coordinate line marking after wall paint?",
+        answer:
+          "Yes, demarcation follows cure on floors and walls under one QA narrative where programmes combine.",
+      },
     ],
     relatedServices: [
       { href: "/painting/epoxy-floors", label: "Epoxy flooring" },
@@ -1946,26 +2056,26 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Parking Garage Painting Contractors Gauteng | Maverick",
       description:
-        "Parking garage and basement painting: light-reflective anti-carbonation wall coatings, hot-tire-resistant deck polyurethanes, chloride-aware spalling repair, SANS line marking, and phased programmes for occupied sectional-title and commercial assets.",
+        "Parking garage painting in Gauteng: light-reflective walls, hot-tire deck coatings, SANS line marking, and phased programmes for occupied assets.",
       path: "/painting/parking-garage-painting",
     },
     h1: "Parking garage & basement painting",
     eyebrow: "Commercial painting",
     heroLead:
-      "Subterranean and multi-level parking structures endure relentless mechanical stress, corrosive automotive fluids, and carbon monoxide exhaust staining. Maverick applies high-visibility, light-reflective coatings to enhance driver safety and reduce lighting load, while deck films resist hot-tire pickup, abrasive wear, and petrochemical spills, sequenced with expansion joint and spalling repairs trustees can approve.",
+      "Subterranean and multi-level parking structures endure relentless mechanical stress, corrosive automotive fluids, and carbon monoxide exhaust staining. Maverick applies high-visibility, light-reflective coatings to enhance driver safety and reduce lighting load, while deck films resist hot-tire pickup, abrasive wear, and petrochemical spills, with substrate prep sequenced before coatings where trustees approve the programme.",
     breadcrumbs: [
       { label: "Services", href: "/services" },
       { label: "Painting services", href: "/painting-services" },
       { label: "Parking garage painting", href: "/painting/parking-garage-painting" },
     ],
     schemaServiceName: "Parking garage painting",
-    schemaServiceDescription: "Basement and parking structure painting with structural coordination in Gauteng.",
+    schemaServiceDescription: "Basement and parking structure painting and protective deck coatings in Gauteng.",
     sections: [
       {
-        title: "Chloride, spalling & structural interfaces",
+        title: "Substrate prep before deck & wall coatings",
         paragraphs: [
-          "Deck edges with rust bleed or missing cover receive injection, passivation, or mortar rebuild before coatings, painting cannot silence chloride cells that keep delaminating concrete in parking environments.",
-          "We coordinate with expansion joint rehabilitation so movement and waterproofing interfaces stay continuous through the garage stack.",
+          "Deck edges with rust bleed, hollow plaster, or failed old coatings are scoped for prep before topcoats; painting cannot mask active delamination in parking environments.",
+          "We sequence expansion joint and concrete prep with coating phases so movement interfaces stay continuous through the garage stack.",
         ],
       },
       {
@@ -2001,14 +2111,14 @@ export const serviceDeepRegistryB: Pick<
       {
         title: "Retail podium parking",
         summary:
-          "Spalling at expansion joints repaired before deck coating renewal; CO exhaust staining addressed with specified wall preparation.",
+          "Substrate prep at expansion joints preceded deck coating renewal; CO exhaust staining addressed with specified wall preparation.",
       },
     ],
     faqs: [
       {
         question: "Do you repair concrete before painting parking decks?",
         answer:
-          "Yes, spalling, joints, and active leaks are scoped and sequenced before deck and wall coatings.",
+          "Yes, concrete defects, joints, and active leaks are scoped and sequenced before deck and wall coatings.",
       },
       {
         question: "Can cars park during works?",
@@ -2030,9 +2140,25 @@ export const serviceDeepRegistryB: Pick<
         answer:
           "Yes, see our road and yard line marking scope for SANS-aligned layouts and traffic-rated materials.",
       },
+      {
+        question: "What deck coatings suit public parking levels?",
+        answer:
+          "Hot-tire-resistant polyurethanes rated for the traffic class, with cure holds published before bays reopen.",
+      },
+      {
+        question: "Do you work in sectional-title basements?",
+        answer:
+          "Yes, with trustee phasing, cash-flow splits, and resident traffic plans reviewed before mobilisation.",
+      },
+      {
+        question: "How do you manage fumes in enclosed decks?",
+        answer:
+          "Ventilation plans, product selection, and bay rotation are written into method statements before coating starts.",
+      },
     ],
     relatedServices: [
-      { href: "/structural-repairs/concrete-spalling", label: "Concrete spalling repair" },
+      { href: "/painting/epoxy-floors", label: "Epoxy flooring" },
+      { href: "/painting/road-marking", label: "Road & line marking" },
       { href: "/painting/body-corporate", label: "Body corporate painting" },
       { href: "/painting-services", label: "Painting services hub" },
     ],
@@ -2042,7 +2168,7 @@ export const serviceDeepRegistryB: Pick<
     meta: {
       title: "Road & Yard Line Marking Contractors Gauteng | Maverick",
       description:
-        "SANS-aligned car park, warehouse yard, and estate road line marking in Gauteng. Road-grade acrylics, MMA cold plastic, retro-reflective glass beads, disabled bays, fire lanes, and OHSA exclusion zones.",
+        "SANS line marking for Gauteng yards, car parks, and estates — acrylics, MMA cold plastic, retro-reflective beads, and safety zones.",
       path: "/painting/road-marking",
     },
     h1: "Road, yard & car park line marking",
@@ -2131,6 +2257,16 @@ export const serviceDeepRegistryB: Pick<
         question: "Can marking follow a parking garage repaint?",
         answer:
           "Yes, line marking is sequenced after deck cure as part of integrated parking structure programmes.",
+      },
+      {
+        question: "Do you mark EV bays and loading hatch zones?",
+        answer:
+          "Yes. We layout EV, disabled, fire lane, and loading hatch markings from client drawings or SANS defaults, then stencil and bead as specified.",
+      },
+      {
+        question: "How long do yard markings typically last?",
+        answer:
+          "Depends on tyre scrub, chemicals, and product choice — MMA lasts longer under heavy forklift traffic than standard acrylic. We recommend a maintenance cycle after survey.",
       },
     ],
     relatedServices: [
