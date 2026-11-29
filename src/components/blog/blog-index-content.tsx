@@ -10,22 +10,22 @@ import { STATIC_PAGE_VISUALS } from "@/data/static-pages-content";
 
 const contentCategories = [
   {
-    title: "Structural remediation",
-    icon: Wrench,
-    description: "Concrete cancer, crack injection, expansion joints, and spalling repair.",
-    href: "/blog/structural-remediation",
-  },
-  {
-    title: "Waterproofing & damp",
-    icon: Layers,
-    description: "Torch-on vs liquid membranes, balconies, rising damp, and roof maintenance.",
-    href: "/blog/waterproofing",
+    title: "Body corporate painting",
+    icon: Building,
+    description: "STSMA maintenance planning, reserve funds, and sectional-title painting programmes.",
+    href: "/blog/stsma-10-year-maintenance-plan-guide",
   },
   {
     title: "Commercial & industrial",
-    icon: Building,
-    description: "Corrosion control, HACCP floors, line marking, and OHS at height.",
-    href: "/blog/industrial",
+    icon: Layers,
+    description: "Warehouse line marking, rope access vs scaffolding, and plant painting logistics.",
+    href: "/blog/sans-731-warehouse-line-marking",
+  },
+  {
+    title: "Painting services",
+    icon: Wrench,
+    description: "Interior, exterior, roof, and industrial painting scopes across Gauteng.",
+    href: "/painting-services",
   },
 ];
 
@@ -57,8 +57,8 @@ export function BlogIndexContent() {
           <BookOpen className="mb-4 h-10 w-10 text-secondary" aria-hidden />
           <h1 className="type-h1 mb-5 max-w-4xl uppercase">The expertise hub. Technical guides & insights.</h1>
           <p className="type-lead mb-8 max-w-3xl text-zinc-400">
-            Expert resources on structural defects, waterproofing, STSMA compliance, and industrial coatings for
-            Gauteng assets.
+            Expert resources on body corporate painting, commercial programmes, STSMA compliance, and industrial
+            painting for Gauteng assets.
           </p>
           <Button asChild className="h-auto rounded-lg bg-secondary px-6 py-3 font-bold text-primary hover:bg-[#4AD5E2]">
             <Link href="/contact">Contact an expert</Link>

@@ -26,8 +26,8 @@ export function AboutHubNav() {
             Explore our service hubs
           </h2>
           <p className="type-body m-0 text-zinc-500">
-            Maverick programmes span six technical hubs. Start with the scope closest to your defect or procurement
-            brief.
+            Maverick programmes focus on painting — interiors, exteriors, industrial sites, roofs, and high-access
+            work. Start with the scope closest to your brief.
           </p>
         </header>
 

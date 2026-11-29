@@ -21,11 +21,11 @@ export function HomeServicePillars() {
         <header className="mb-8 max-w-3xl md:mb-10">
           <p className="type-eyebrow mb-3">Core expertise</p>
           <h2 id="home-pillars-heading" className="type-h2 mb-3">
-            Four pillars of asset protection
+            Four pillars of painting excellence
           </h2>
           <p className="type-body m-0 text-zinc-500">
-            Start with the hub that matches your defect or procurement brief, then drill into the technical spoke page
-            you need.
+            Start with the painting programme that matches your brief, then drill into the technical service page you
+            need.
           </p>
         </header>
 

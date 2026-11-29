@@ -9,11 +9,11 @@ export function ServicesAdditionalHubs() {
         <header className="mb-8 max-w-3xl md:mb-10">
           <p className="type-eyebrow mb-3">Specialist hubs</p>
           <h2 id="services-additional-hubs-heading" className="type-h2 mb-3">
-            Damp proofing &amp; high-access work
+            High-access painting work
           </h2>
           <p className="type-body m-0 text-zinc-500">
-            Moisture ingress and façade access often sit alongside structural and painting scopes. These hubs cover
-            the programmes procurement teams search for separately.
+            Rope access and hybrid façade programmes for towers and hard-to-reach elevations, coordinated with the
+            painting scopes above.
           </p>
         </header>
 

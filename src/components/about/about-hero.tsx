@@ -19,13 +19,13 @@ export function AboutHero() {
       <div className="page-container">
         <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-2 lg:gap-12">
           <div className="flex flex-col justify-center">
-            <p className="type-phase mb-3">The structural asset maintenance partner</p>
+            <p className="type-phase mb-3">Gauteng painting contractors you can trust</p>
             <h1 id="about-hero-heading" className="type-h1 mb-5 uppercase">
               Driven by experience. Built for trust.
             </h1>
             <p className="type-lead mb-4 max-w-2xl text-zinc-400">
               Maverick Painting was established in 2004 and is led by a management team with more than 50 years
-              combined experience in coatings, waterproofing, and structural remediation.
+              combined experience in interior, exterior, industrial, and sectional-title painting.
             </p>
             <p className="type-body mb-8 max-w-2xl">
               We are committed to verifiable safety, reliability, and guaranteed workmanship—with independent
@@ -44,8 +44,8 @@ export function AboutHero() {
           <div className="flex flex-col gap-4">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/10">
               <Image
-                src="/images/structural-concrete-spalling-handover.jpg"
-                alt="Maverick Painting structural repair handover on a Gauteng commercial asset"
+                src="/images/painting-body-corporate-estate.jpg"
+                alt="Maverick Painting exterior programme handover on a Gauteng estate"
                 fill
                 priority
                 className="object-cover"

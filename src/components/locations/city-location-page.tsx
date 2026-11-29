@@ -82,7 +82,7 @@ export function CityLocationPage({ loc }: CityLocationPageProps) {
                 {loc.metaTitle}
               </h1>
               <p className="type-lead mb-4 max-w-2xl text-zinc-400">
-                Structural repairs, waterproofing, and painting with independent QA for assets near{" "}
+                Interior, exterior, and industrial painting with independent QA for assets near{" "}
                 <span className="font-semibold text-white">{loc.landmarks.join(", ")}</span>.
               </p>
               <p className="type-body mb-4 max-w-2xl">{loc.regionalNarrative}</p>

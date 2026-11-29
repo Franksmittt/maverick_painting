@@ -1,11 +1,11 @@
-import { Building, ClipboardCheck, Scroll, Wrench } from "lucide-react";
+import { Building, ClipboardCheck, Scroll, PaintBucket } from "lucide-react";
 import { SolutionPageLayout } from "@/components/solution-page-layout";
 import { withOgImage } from "@/lib/page-metadata";
 
 export const metadata = withOgImage({
-  title: "Developer Handover & New Build Coatings | SANS-Aligned QA | Maverick",
+  title: "Developer Handover Painting | SANS-Aligned QA | Maverick",
   description:
-    "Practical completion support for developers and QS teams: structural remediation, waterproofing, coatings to manufacturer data sheets, and independent QA documentation for defect-free handovers.",
+    "Practical completion painting support for developers and QS teams: manufacturer data-sheet systems, high-volume programmes, and independent QA documentation for defect-free handovers.",
   path: "/solutions/for-developers",
 });
 
@@ -16,24 +16,24 @@ const faqs = [
       "Timestamped records of substrate preparation, environmental readings, and film build give developers defensible evidence during defects liability periods, reducing disputes with body corporates and incoming facility managers.",
   },
   {
-    question: "Do you work to SANS 10400-related coating requirements?",
+    question: "Can you run high-volume painting on multi-block shells?",
     answer:
-      "We implement engineer and manufacturer specifications aligned with national building regulations pathways for structural and fire-related interfaces, execution documentation is our deliverable; engineering sign-off remains with the appointed professional.",
+      "Yes. HEA airless and phased mobilisation cover multi-block residential and commercial shells across Gauteng logistics and estate nodes.",
   },
   {
-    question: "Can you fix snags before final coat?",
+    question: "Can you close snags before final coat?",
     answer:
-      "Yes, spalling, crack injection, balcony waterproofing, and joint rehabilitation can be sequenced in one programme before architectural and protective topcoats close the envelope.",
+      "Yes. Surface repairs, skim work, and joint touch-ups are sequenced before architectural and protective topcoats close the envelope.",
   },
   {
     question: "Do you coordinate with the project QS and engineer?",
     answer:
-      "Yes. We work from issued specifications, submit method statements, and align inspection hold points with the professional team before closing concealed layers.",
+      "Yes. We work from issued specifications, submit method statements, and align inspection hold points with the professional team before closing coats.",
   },
   {
     question: "Which manufacturer systems do you install at handover?",
     answer:
-      "We apply specified waterproofing, structural repair, and coating systems from approved manufacturers with batch records and film-build logs suitable for defects liability files.",
+      "We apply specified paint and coating systems from approved manufacturers with batch records and film-build logs suitable for defects liability files.",
   },
   {
     question: "How do you manage weather risk on new-build envelopes?",
@@ -48,8 +48,8 @@ export default function DeveloperSolutionsPage() {
       solutionKey="developers"
       path="/solutions/for-developers"
       breadcrumbLabel="Developers"
-      h1="Handover-ready assets with QA files your QS can audit."
-      lead="Developers need coatings and waterproofing that survive defects liability, not cosmetic close-out paint. Maverick delivers manufacturer-aligned application, structural remediation where required, and independent third-party QA so practical completion packs include measurable evidence, not verbal assurances from site."
+      h1="Handover-ready painting with QA files your QS can audit."
+      lead="Developers need painting programmes that survive defects liability, not cosmetic close-out coats. Maverick delivers manufacturer-aligned application and independent third-party QA so practical completion packs include measurable evidence."
       valueProps={[
         {
           title: "Manufacturer-aligned execution",
@@ -66,10 +66,10 @@ export default function DeveloperSolutionsPage() {
           accent: "tertiary" as const,
         },
         {
-          title: "Structural envelope integrity",
+          title: "Interior & exterior close-out",
           description:
-            "Spalling, injection, expansion joints, and tanking sequenced before final aesthetics so latent defects are not buried under topcoat.",
-          icon: Wrench,
+            "Corridors, apartments, façades, and common areas sequenced so snags are closed before protective topcoats lock the finish.",
+          icon: PaintBucket,
           accent: "secondary" as const,
         },
         {
@@ -81,28 +81,28 @@ export default function DeveloperSolutionsPage() {
         },
       ]}
       narrative={{
-        heading: "Mitigating latent defects after handover",
+        heading: "Cleaner handovers through painting discipline",
         paragraphs: [
-          "Water ingress, spalling at podium levels, and failed balcony detailing are among the costliest post-handover disputes. Maverick sequences waterproofing, structural repair, and coatings under one accountable programme with hold points specifiers can witness.",
-          "Independent QA captures moisture readings, batch references, and repair maps, documentation that supports SANS 10400 compliance narratives and smoother transitions to sectional-title schemes.",
-          "We mobilise across Midrand, Centurion, East Rand logistics corridors, and West Rand nodes where mining legacy hydrology demands engineered tanking, not generic damp paint.",
+          "Failed film build, uneven colour, and rushed prep are among the costliest post-handover disputes. Maverick sequences preparation, priming, and finish coats under one accountable programme with hold points specifiers can witness.",
+          "Independent QA captures batch references, environmental readings, and film-build logs that support smoother transitions to sectional-title schemes.",
+          "We mobilise across Midrand, Centurion, East Rand logistics corridors, and West Rand nodes with production-friendly phasing for live sites.",
         ],
       }}
       serviceLinks={[
         {
-          href: "/waterproofing/basement-tanking",
-          label: "Basement tanking",
-          blurb: "Negative- and positive-side systems for hydrostatic pressure on below-grade assets.",
-        },
-        {
-          href: "/structural-repairs",
-          label: "Structural repairs",
-          blurb: "Spalling, crack injection, and joint sealing before handover coatings.",
-        },
-        {
           href: "/painting/high-volume-commercial-painting",
           label: "High-volume commercial painting",
           blurb: "HEA airless programmes for large residential and commercial shells.",
+        },
+        {
+          href: "/painting/commercial-painting",
+          label: "Commercial painting",
+          blurb: "Offices, clinics, and retail interiors with occupied-tenant controls.",
+        },
+        {
+          href: "/painting/external-walls",
+          label: "External wall painting",
+          blurb: "Façade systems matched to Highveld UV and thermal cycling.",
         },
         {
           href: "/our-process-independent-qa",

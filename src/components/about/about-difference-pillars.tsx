@@ -11,7 +11,7 @@ export function AboutDifferencePillars() {
             The Maverick difference
           </h2>
           <p className="type-body m-0 text-zinc-500">
-            Four non-negotiable standards that de-risk structural, waterproofing, and coating programmes for
+            Four non-negotiable standards that de-risk interior, exterior, and industrial painting programmes for
             trustees, developers, and facility managers.
           </p>
         </header>

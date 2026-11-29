@@ -23,8 +23,8 @@ export function HomeFeaturedServices({
             </h2>
             <p className="type-body m-0 text-zinc-500">
               {services.length === HOME_FEATURED_SERVICES.length
-                ? "Twelve high-intent entry points across structural, waterproofing, coatings, painting, and access work."
-                : "Interior, exterior, and roof painting lead the list, followed by every dedicated service page across structural, waterproofing, coatings, damp proofing, and access work."}
+                ? "Twelve high-intent painting entry points across interiors, exteriors, roofs, industrial sites, and high-access work."
+                : "Interior, exterior, and roof painting lead the list, followed by every dedicated painting and access service page."}
             </p>
           </header>
           {hideOverviewLink ? (

@@ -66,14 +66,13 @@ export function ServicesOverview() {
           aria-hidden
         />
         <div className="page-container relative">
-          <p className="type-phase mb-5 text-secondary">The turn-key asset solution</p>
+          <p className="type-phase mb-5 text-secondary">Painting programmes that hold up</p>
           <h1 id="services-hero-heading" className="type-h1 max-w-4xl text-4xl sm:text-5xl lg:text-6xl lg:leading-[1.05]">
-            Painting, waterproofing & structural repair services in Gauteng
+            Painting services in Gauteng — interior, exterior, roof & industrial
           </h1>
           <p className="type-lead mt-6 max-w-3xl text-zinc-500">
-            We are not general painters. We are structural remediation specialists, approved applicators, and advanced
-            coating experts, delivering guaranteed programmes from defect identification through to the final protective
-            layer across Gauteng.
+            Owner-supervised painting contractors for homes, body corporates, commercial façades, warehouses, and
+            industrial sites — with manufacturer-backed systems and independent QA on agreed scopes across Gauteng.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
@@ -97,7 +96,7 @@ export function ServicesOverview() {
         <div className="page-container">
           <header className="mb-6 max-w-2xl md:mb-8">
             <p className="type-eyebrow mb-2">Technical scopes</p>
-            <h2 className="type-h3 text-xl sm:text-2xl">Structural, coatings, and waterproofing in the field</h2>
+            <h2 className="type-h3 text-xl sm:text-2xl">Interior, exterior, and industrial painting in the field</h2>
           </header>
           <ServiceImageTriptych images={SERVICES_VISUAL_STRIP} />
         </div>
